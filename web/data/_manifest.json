@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T00:33:28+09:00",
+  "generated_at": "2026-12-02T01:35:24+09:00",
   "note": "publish_web.py 산출물. 손으로 고치지 마라 — 다음 실행에 덮어써진다.",
   "source": {
     "segments.geojson": {
@@ -11,7 +11,7 @@
       "bytes": 12090
     },
     "_manifest.json": {
-      "sha256": "7d46f249a4a994a343d73531e0d12c9d1dfa68f4eb19cba548eff319d42e57b4",
+      "sha256": "dac79961aaa6c8afc3d1cf017d19f8563c6d57dc510e850b24151d25bfd83521",
       "bytes": 123415
     }
   },
