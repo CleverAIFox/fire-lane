@@ -225,6 +225,8 @@ REVIEWED_NONPYTHON_CHILDREN: dict[str, str] = {
     "test_contract_split.py": "`bash -c` 로 워크플로 단계 본문을 임시 `GITHUB_ENV` 파일에만 쓴다",
     "test_fix_door.py": "`git worktree add` 는 임시 디렉터리에 HEAD 를 내고 `.git/worktrees` 메타만 만든다 — 추적 파일에 안 쓴다",
     "test_k2.py": "임시 `pipe.sh` 가 표준입력을 읽을 뿐이다",
+    "test_naviweight.py": "`git init` 은 `tmp_path` 안 — 나머지 git 은 `-C` 임시 저장소 · `changed_files` 는 `NW.ROOT` 를 임시로 바꾼 뒤에만 부른다(DECISIONS §852)",
+    "test_relock_bot_pr.py": "`git init` 둘(맨 원격 · 저장소)은 `tmp_path` 안 — git 은 `-C` 임시 저장소 · push 는 임시 맨 원격 · `bash` 는 임시 복사본을 `cwd` 임시로(§852)",
     "test_prepush_hook.py": "`git init` 은 `tmp_path` 안 — 임시 저장소",
     "test_pushready.py": "`git init` 은 `tmp_path` 안 — 임시 저장소",
     "test_rawdiff_code.py": "`git init` 은 `tmp_path` 안 — 임시 저장소",

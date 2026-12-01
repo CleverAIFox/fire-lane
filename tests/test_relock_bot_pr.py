@@ -28,7 +28,7 @@ SCRIPT = ROOT / "tools/relock_bot_pr.sh"
 BOT = "dependabot/uv/part/infra/judgment-closure-abc"
 ALLOWED = ("data/golden/.code_fingerprint", "data/processed/_manifest.json", "web/data/_manifest.json")
 
-pytestmark = pytest.mark.skipif(shutil.which("bash") is None or shutil.which("git") is None, reason="bash · git 이 없다")
+pytestmark = pytest.mark.skipif(shutil.which("bash") is None or shutil.which("git") is None, reason="환경skip(도구) — bash · git 이 없다")
 
 FAKE_GH = r"""#!/usr/bin/env bash
 echo "gh $*" >> "$FAKE_LOG"
