@@ -4,6 +4,8 @@ naviweight.py — **출동 중에 끊기는 것이 없는가.**
 
     uv run python tools/naviweight.py             선언 대조 (소스 · 어디서나)
     uv run python tools/naviweight.py --build     빌드본 무게 래칫 (빌드가 있어야 한다)
+    uv run python tools/naviweight.py --build --base origin/part/infra
+                                                  의존성 허용폭을 로컬 가지에서 가른다(§852 · CI 는 이벤트에서 base 를 읽는다)
     uv run python tools/naviweight.py --selftest
 
 ── 왜 생겼나 (DECISIONS §312) ──────────────────────────────────
@@ -28,8 +30,9 @@ PLAN §13 W13-3 · W13-4 둘이 같은 자리를 가리켰다 — **4G 첫 진�
   「끊겨도 되는 것」으로 적고 그 목록이 늘지 않게 붙든다.
 
 IN    web/navi/src/** · web/navi/index.html · web/navi/dist/**
+      (진입 청크가 선언을 넘을 때만) git 이력 · `GITHUB_EVENT_PATH` — base 대비 바뀐 파일(§852)
 OUT   표준출력
-PARAM 없다. 문턱 둘 다 래칫이고, `EXTERNAL` 만 `ratchet.py` 가 조인다
+PARAM `DEP_ONLY_SLACK`(256B · 의존성만 바뀐 변경의 허용폭 · 선언값 기준 · 근거는 그 자리). 문턱 둘은 래칫이고, `EXTERNAL` 만 `ratchet.py` 가 조인다
 밖    **바이트를 줄이는 방법은 안 고른다.** 무엇을 쪼갤지는 사람이 정한다 —
       이 도구는 분모만 센다(원칙 ⑥).
       **글자 파일이 옳은가는 안 본다** — `npm run glyphs -- --check` 가 든다.
@@ -169,6 +172,18 @@ OPS_DELTA_MAX = 1_024
 #: 줄었을 때 「선언을 내려라」 하고 우는 문턱. 1바이트마다 울면 사람이 관문을 끈다.
 ENTRY_SLACK_DOWN = 1_024
 
+#: ★ 2026-12-02 (DECISIONS §852). **의존성만 바뀐 변경**의 진입 청크 허용폭(바이트) — **선언값 `ENTRY_BYTES` 기준**이다.
+#:   근거: 같은 앱 소스에서 빌드 도구 판만 바뀌어 진입 청크가 는 실측 두 번 — vite 8.3.5 → 8.3.7(PR 382 · +96B · §776 D) ·
+#:   navi-all(PR 415 · +64B). 그 위로 두 번 남짓을 더 받는 폭이다.
+#:   ★ 직전 실측 기준이 아니다 — 그렇게 재면 매달 몇십 바이트씩 오르는 것을 영영 못 잡는다. 선언값에서 누적으로 센다.
+#:   ★ 「의존성만」의 판별은 **base 대비 바뀐 파일 목록**이다(`DEP_ONLY_FILES` 의 부분집합일 때만) — 누가 올렸는지(봇 이름)로 가르지 않는다.
+#:     앱 코드가 한 줄이라도 섞이면 0 이다. base 를 못 구하거나 목록을 못 읽어도 0 이다(닫힌 쪽).
+#:   ★ 머지된 뒤가 이 수의 값이다 — 허용폭으로 들어온 몇십 바이트는 **다음 앱 변경에서 빨강으로 돌아온다**(섞임은 0 이므로).
+#:     그때 사람이 §776 처럼 `ENTRY_BYTES` 를 올리고 무엇을 사서 올렸는지 적는다. 허용폭은 결정을 미루는 문이지 지우는 문이 아니다.
+DEP_ONLY_SLACK = 256
+#: 이 둘만 바뀌었을 때가 「의존성만」이다(저장소 뿌리 기준 경로).
+DEP_ONLY_FILES = frozenset({"web/navi/package.json", "web/navi/package-lock.json"})
+
 #: ★ `ENTRY_KB` 는 **안 태운다.** `tools/ratchet.py` 의 규약은 「어디서나 잴 수 있는
 #:   수」를 전제하는데, 진입 청크는 **빌드본이 있어야** 재진다. 빌드본이 없는 기계
 #:   (새 클론 · 배달 검증 작업트리)에서 `ratchet_values()` 가 그 이름을 못 내고,
@@ -234,6 +249,88 @@ def bare_entry_bytes() -> tuple[int | None, int | None]:
     return (bare, mine - bare) if bare is not None else (None, None)
 
 
+# ── ②′ 의존성만 바뀐 변경인가 (DECISIONS §852) ──────────────────
+def _git(*args: str) -> str | None:
+    """git 을 부른다. 실패하면 None — **판정을 못 하는 것은 허용폭 0 이다**(닫힌 쪽)."""
+    try:
+        r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=120)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def _event_base() -> tuple[str | None, str]:
+    """GitHub 이벤트가 말하는 base 커밋. pull_request → `pull_request.base.sha` · push → `before`.
+
+    ★ PR 의 체크아웃은 머지 커밋(base 끝 + head)이라 `base.sha` 와 HEAD 의 차이가 곧 PR 이 바꾼 것이다 — 이력(merge-base)이
+      필요 없어 checkout 깊이 1 에서도 커밋 둘만 있으면 된다. base 가 그새 움직여 차이에 남의 파일이 끼면 「섞임」이 되어
+      허용폭이 0 이다 — 틀려도 닫힌 쪽으로만 틀린다.
+    """
+    import json
+
+    from firelane.paths import env as _env  # ★ 환경 읽기는 `paths.env` 한 곳이다(`env_check`)
+    path, event = _env("GITHUB_EVENT_PATH"), _env("GITHUB_EVENT_NAME")
+    if not path:
+        return None, "PR · push 밖이다(`--base` 도 없다)"
+    try:
+        ev = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None, f"이벤트 파일을 못 읽었다({event or '?'})"
+    if event in ("pull_request", "pull_request_target"):
+        sha = ((ev.get("pull_request") or {}).get("base") or {}).get("sha")
+    elif event == "push":
+        sha = ev.get("before")
+    else:
+        return None, f"`{event}` 에는 base 가 없다"
+    if not sha or set(sha) == {"0"}:            # 새 가지의 첫 push 는 before 가 0 이다
+        return None, f"`{event}` 의 base 가 비었다"
+    return sha, f"{event} base {sha[:12]}"
+
+
+def changed_files(base: str | None = None) -> tuple[list[str] | None, str]:
+    """base 대비 바뀐 파일(저장소 뿌리 기준) · 그 base 가 어디서 왔는지. 못 구하면 (None, 사유).
+
+    `--base REF` 를 주면 `merge-base HEAD REF` 대비다(로컬 가지). 안 주면 GitHub 이벤트의 base 커밋 대비다.
+    ★ CI 의 checkout 은 깊이 1 이라 base 커밋이 없을 수 있다 — **GitHub Actions 안에서만** 그 커밋 하나를 받아 온다.
+      로컬에서는 안 받는다(네트워크를 부르는 관문은 오프라인에서 멈춘다 · 그때는 허용폭 0 으로 지나간다).
+    """
+    from firelane.paths import env as _env
+    if base:
+        mb = _git("merge-base", "HEAD", base)
+        if not mb:
+            return None, f"`{base}` 와의 공통 조상을 못 찾았다"
+        sha, how = mb.strip(), f"merge-base(HEAD, {base}) {mb.strip()[:12]}"
+    else:
+        sha, how = _event_base()
+        if sha is None:
+            return None, how
+        if _git("cat-file", "-e", f"{sha}^{{commit}}") is None and _env("GITHUB_ACTIONS") == "true":
+            _git("fetch", "--no-tags", "--depth=1", "origin", sha)
+    out = _git("diff", "--name-only", sha, "HEAD")
+    if out is None:
+        return None, f"{how} — 차이를 못 읽었다(커밋이 없다)"
+    return [ln for ln in out.splitlines() if ln.strip()], how
+
+
+def entry_verdict(got: int, declared: int, files: list[str] | None) -> tuple[bool, str]:
+    """진입 청크가 선언을 넘었을 때 통과인가 · 그 한 줄. 넘지 않았으면 (True, "")."""
+    over = got - declared
+    if over <= 0:
+        return True, ""
+    if files is None:
+        return False, "base 대비 바뀐 파일을 못 구했다 — 허용폭 0(닫힌 쪽)"
+    if not files:
+        return False, "base 대비 바뀐 파일이 없다 — 허용폭 0"
+    others = sorted(set(files) - DEP_ONLY_FILES)
+    if others:
+        return False, (f"앱 쪽 파일 {len(others)}개가 섞였다(예: `{others[0]}`) — 허용폭 0")
+    if over > DEP_ONLY_SLACK:
+        return False, f"의존성만 바뀌었지만 +{over:,}B 는 허용폭 {DEP_ONLY_SLACK}B(선언값 기준)를 넘는다"
+    return True, (f"진입 청크 +{over:,}B — 의존성만 바뀌었고({' · '.join(sorted(files))}) 허용폭 {DEP_ONLY_SLACK}B(선언값 "
+                  f"{declared:,}B 기준) 안이라 통과. ★ 머지 뒤 앱 코드가 섞인 변경에서는 이 몫이 빨강으로 돌아온다 — "
+                  "그때 사람이 `ENTRY_BYTES` 를 올린다(DECISIONS §776 · §852)")
+
+
 # ── ③ 지도 워커가 산출물에 있는가 ───────────────────────────────
 #: 워커 자산 이름의 뿌리. `maplibre-gl-worker-<해시>.js` 로 나온다.
 WORKER = "maplibre-gl-worker"
@@ -292,7 +389,7 @@ def worker_faults(assets: Path | None = None) -> list[str]:
     return bad
 
 
-def check(build: bool) -> list[str]:
+def check(build: bool, base: str | None = None) -> list[str]:
     bad = []
     h = hosts()
     print(f"바깥 호스트 {len(h)} · 래칫 {EXTERNAL} · 선언된 예외 {len(ALLOWED)}")
@@ -334,8 +431,14 @@ def check(build: bool) -> list[str]:
             kib = f"{got / 1024:.2f}KiB"
             print(f"진입 청크 {got:,}B({kib}) · 래칫 {ENTRY_BYTES:,}B" + (f" · 중개자 판 +{ops_delta:,}B(상한 {OPS_DELTA_MAX:,})" if ops_delta is not None else ""))
             if got > ENTRY_BYTES:
-                bad.append(f"진입 청크가 {got:,}B 로 늘었다 (래칫 {ENTRY_BYTES:,}B · +{got - ENTRY_BYTES:,}B)\n"
-                           "       **4G 첫 진입 시간이 곧 출동 시각이다**")
+                files, how = changed_files(base)
+                ok, line = entry_verdict(got, ENTRY_BYTES, files)
+                if ok:
+                    print(f"  {line}\n  (base: {how})")
+                else:
+                    bad.append(f"진입 청크가 {got:,}B 로 늘었다 (래칫 {ENTRY_BYTES:,}B · +{got - ENTRY_BYTES:,}B)\n"
+                               "       **4G 첫 진입 시간이 곧 출동 시각이다**\n"
+                               f"       의존성 허용폭 없음 — {line} (base: {how})")
             elif got < ENTRY_BYTES - ENTRY_SLACK_DOWN:
                 bad.append(f"진입 청크가 {got:,}B 로 줄었다 — 이 파일의 `ENTRY_BYTES` 를 {got:,} 로 **손으로** 내린다(`ratchet.py --write` 는 안 받는다 — 빌드본이 있어야 재져서 `RATCHETS` 에 안 태웠다)")
             if ops_delta is not None and ops_delta > OPS_DELTA_MAX:
@@ -394,20 +497,33 @@ def selftest() -> int:
         if not worker_faults(a):
             fails.append("워커 파일이 없는데 통과한다 — **브라우저에서 404** 다")
 
+    # ★ ②′ 의존성 허용폭 (§852) — 경계 양쪽 · 섞임 · 못 구함. 「통과하나」만 물으면 항상 통과하는 문이 된다.
+    dep = sorted(DEP_ONLY_FILES)
+    for got, files, want, what in (
+            (ENTRY_BYTES + DEP_ONLY_SLACK, dep, True, "의존성만 · 허용폭 끝(+256B)을 막는다"),
+            (ENTRY_BYTES + DEP_ONLY_SLACK + 1, dep, False, "의존성만 · 허용폭 밖(+257B)을 통과시킨다"),
+            (ENTRY_BYTES + 1, [*dep, "web/navi/src/App.tsx"], False, "앱 코드가 섞였는데 허용폭을 준다"),
+            (ENTRY_BYTES + 1, None, False, "base 를 못 구했는데 허용폭을 준다(열린 쪽 실패)"),
+            (ENTRY_BYTES + 1, [], False, "바뀐 파일이 없는데 허용폭을 준다")):
+        if entry_verdict(got, ENTRY_BYTES, files)[0] is not want:
+            fails.append(f"허용폭 — {what}")
+
     for f in fails:
         print(f"  ✗ {f}")
-    print(f"selftest {'초록' if not fails else f'{len(fails)}건 실패'} · 판별식 8")
+    print(f"selftest {'초록' if not fails else f'{len(fails)}건 실패'} · 판별식 13")
     return 1 if fails else 0
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="출동 중에 끊기는 것이 없는가")
     ap.add_argument("--build", action="store_true", help="빌드본 무게까지 본다")
+    ap.add_argument("--base", metavar="REF",
+                    help="의존성 허용폭을 가를 base(로컬 가지 · merge-base 대비). 없으면 GitHub 이벤트의 base — 둘 다 없으면 허용폭 0")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
     if a.selftest:
         return selftest()
-    bad = check(a.build)
+    bad = check(a.build, a.base)
     if bad:
         print("\n✗ 내비 의존")
         for b in bad:
