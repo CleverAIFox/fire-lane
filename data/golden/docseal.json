@@ -2842,20 +2842,20 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0fffa1bf2b94f470",
    "1b2431d0ca2fc0ab",
-   "303f4e908def9cdc",
-   "4ddf728af8ab8d2f"
+   "4ddf728af8ab8d2f",
+   "5fdf678dd51f46d6",
+   "8b4bb96cb620fdcf"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tools/navi_env.py": "f5ea19cf34bdc7aa",
    "tools/verify.sh": "9f4290b9bff9bc20",
    "web/config.js": "25b0469e1fffe1f6",
    "web/navi/test/progress.test.ts": "7ba608d12ea14274",
    "본문": "55baeb6f7905416d"
   },
-  "sha": "0fffa1bf2b94f470"
+  "sha": "5fdf678dd51f46d6"
  },
  "DECISIONS/214": {
   "doc": "docs/DECISIONS.md",
@@ -4106,17 +4106,17 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "1bfff1220aa8a403",
-   "1d62a2ad08473b7f",
-   "511c778bb46e71e3",
-   "6f343fa29b91ef25",
+   "0c5ab2aa2178c68e",
+   "2969aebf927e953d",
+   "350b14c1a4337d0c",
+   "6727104bd183dd60",
    "79e6e0210a7601f3",
    "7a5a880a1d934741",
-   "a8a4cd5baae74776",
-   "ee6496e916b02b0e"
+   "e87b89dfdd04db07",
+   "f8722b6d3f687a9a"
   ],
   "parts": {
-   ".github/workflows/deploy.yml": "4c7e8953e4ccf2fb",
+   ".github/workflows/deploy.yml": "b33e16cf22af911c",
    "tests/test_dest_scope.py": "22a5b421691fe1ae",
    "tests/test_doc_fsck.py": "d6026369fa110cff",
    "tests/test_guards.py": "ba05da80fe2d6b11",
@@ -4130,7 +4130,7 @@
    "tools/sweep.py": "c89c7656f1c9ef36",
    "본문": "3a27a9623747700c"
   },
-  "sha": "a8a4cd5baae74776"
+  "sha": "2969aebf927e953d"
  },
  "DECISIONS/258-1": {
   "doc": "docs/DECISIONS.md",
@@ -4904,20 +4904,20 @@
   "kind": "read",
   "legacy": [
    "0bfa0a72d3c51b74",
-   "2e36a9de85d729dd",
-   "7361993779c8383b",
+   "17499320d0e2cc1f",
+   "40ed6bb159a6fcac",
    "7b5b0e64c4a117d7",
    "90cb66398c15d597",
+   "9bceede00e83d71a",
    "a04ef8397324b047",
+   "a1826aeebd9d6dcf",
    "b1dc01f947410d71",
-   "b36125f0c7d5832f",
+   "c8e5e9173c502da2",
    "d70253e8bb20bd84",
-   "dfd6f9152e2695f8",
-   "f3de5d6420cd0a93",
-   "fa9cb80d3df77016"
+   "f2a8df9253295cad"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_selftests_are_run.py": "6eb2d3c29fae06e3",
    "tools/gate_parity.py": "0a3642fb11bf42e1",
    "tools/scopedecl.py": "c0e5e86dfa3352be",
@@ -4925,7 +4925,7 @@
    "tools/verify.sh": "ef5d82df94567954",
    "본문": "ff5aadecef90b8c6"
   },
-  "sha": "7361993779c8383b"
+  "sha": "c8e5e9173c502da2"
  },
  "DECISIONS/287": {
   "doc": "docs/DECISIONS.md",
@@ -4966,24 +4966,24 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
+   "06df23ea5e3153f6",
    "24cb1a1381ca2912",
-   "28eacc68c13d8db8",
    "2ab6cee7923784ac",
-   "36705c3b4122c501",
-   "affeccf17de8d0ce",
-   "ccb06f229a1c3511",
-   "d8e60df414625443",
-   "f2728b656391cb85"
+   "52717227b022b79b",
+   "9e09f9c2894140b1",
+   "a8eee4a96e5e938a",
+   "b00e2013a1f3ef72",
+   "dcc6e0320e03ac9d"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "sources.yaml": "1f51dbbff5df08eb",
    "tests/test_fieldseal.py": "a9e9ac269773098b",
    "tools/fieldseal.py": "b2736121fb60e092",
    "tools/verify.sh": "bff1c2dc3934bb45",
    "본문": "00ef69af5f136ff2"
   },
-  "sha": "36705c3b4122c501"
+  "sha": "9e09f9c2894140b1"
  },
  "DECISIONS/289": {
   "doc": "docs/DECISIONS.md",
@@ -5366,18 +5366,18 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
+   "3eef96e69425cec1",
    "68687357451e068f",
-   "7e8527f7c2599e65",
-   "92c48b778d7a8219",
-   "b4d786b1f144a161"
+   "90ca705d2f91fe50",
+   "92c48b778d7a8219"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tools/verdictsim.py": "9da20dd809a8aa94",
    "tools/verify.sh": "03afcd7c5d693162",
    "본문": "b79dbbac9f324b4b"
   },
-  "sha": "7e8527f7c2599e65"
+  "sha": "3eef96e69425cec1"
  },
  "DECISIONS/305": {
   "doc": "docs/DECISIONS.md",
@@ -5592,22 +5592,22 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "4270d6fb785ee9af",
-   "873137a27923f0d4",
-   "9cb6360c55698269",
-   "e53086371200df81",
-   "f40a319f4bce25f3",
-   "fd64c2f3af2acf6e"
+   "1e4217eaad2330b2",
+   "5aed5637f26672ef",
+   "615414030dc83597",
+   "ad2ca12e104a3746",
+   "c108a74ea84fa597",
+   "d614d27930f0d496"
   ],
   "parts": {
-   "tests/test_naviweight.py": "1cc42664b8ca6f69",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tests/test_naviweight.py": "46fe18e404927a38",
+   "tools/naviweight.py": "379c58c9705ab029",
    "tools/uicheck.py": "f403bd6143f249c0",
    "tools/verify.sh": "60e13bfd6b926ed5",
    "web/navi/scripts/glyphs.mjs": "c28ef924361fcdc5",
    "본문": "81b1ddcaf779d7d4"
   },
-  "sha": "873137a27923f0d4"
+  "sha": "5aed5637f26672ef"
  },
  "DECISIONS/313": {
   "doc": "docs/DECISIONS.md",
@@ -5681,24 +5681,24 @@
    "tests/test_web_ownership.py",
    "web/navi/scripts/glyphs.mjs"
   ],
-  "fp": "view-v2",
+  "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "5f2bcb8190b422cb",
-   "7ecec6560dde6c8c",
-   "adcacc8de8ddb6c8",
-   "b38327c6ac082f91"
+   "40e4c900e7abd59e",
+   "42f106fd5ced938d",
+   "6ec33a80a334eb7c",
+   "8896aa5058b0dc2c"
   ],
   "parts": {
    "tests/test_delegation.py": "7ffda78d1571e333",
-   "tests/test_naviweight.py": "1cc42664b8ca6f69",
+   "tests/test_naviweight.py": "46fe18e404927a38",
    "tests/test_no_unbounded_waits.py": "2a32cacf1646b45a",
    "tests/test_ownership.py": "3360af9cbaf2573f",
    "tests/test_web_ownership.py": "735956bc279b0499",
    "web/navi/scripts/glyphs.mjs": "c28ef924361fcdc5",
    "본문": "646a7f156a657e23"
   },
-  "sha": "adcacc8de8ddb6c8"
+  "sha": "40e4c900e7abd59e"
  },
  "DECISIONS/317": {
   "doc": "docs/DECISIONS.md",
@@ -5882,16 +5882,16 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "2df94d8c5fee8a6a",
-   "38771c9fac5dc30b",
-   "6cae6e7b30d470e5"
+   "6c08c1af2b311346",
+   "d305451d8f281399",
+   "df1d470f4f8d6101"
   ],
   "parts": {
    "tests/test_navi_worker.py": "f183f6b4dc766681",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/naviweight.py": "379c58c9705ab029",
    "본문": "370b2a1eea7080be"
   },
-  "sha": "38771c9fac5dc30b"
+  "sha": "df1d470f4f8d6101"
  },
  "DECISIONS/324": {
   "doc": "docs/DECISIONS.md",
@@ -5904,23 +5904,23 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "270d7fdc296f1bc1",
-   "300a43bd252d8646",
+   "0bfdca0fd85b9cf5",
    "401e98bb5df02e80",
-   "4e275b0d9cefb3d3",
-   "51770ffa158f81bd",
    "69feee7e0306fbc3",
+   "790e9de221e305db",
+   "82c92030a290f4f0",
+   "bfadfc3a4185c61f",
    "cbe4e885d1f2a53b",
    "e23410b96f673dc3"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_actionpin.py": "bdd3b71589e672b8",
    "tools/actionpin.py": "520af58faa758c4d",
    "tools/verify.sh": "39d0fbdd245f1f3a",
    "본문": "abfd1ba25202b59e"
   },
-  "sha": "300a43bd252d8646"
+  "sha": "0bfdca0fd85b9cf5"
  },
  "DECISIONS/327": {
   "doc": "docs/DECISIONS.md",
@@ -5995,19 +5995,19 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0553197cc5b35632",
-   "74170986e5a655de",
-   "bbb153997abfa3f0",
-   "dd6fc270c0e5fb7b"
+   "11cf58a35b2030f7",
+   "823983d3bed41434",
+   "9339d7c6873e2b5f",
+   "ad8de1b448b696e7"
   ],
   "parts": {
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/naviweight.py": "379c58c9705ab029",
    "web/navi/src/domain/voice.ts": "10237901c0d1da7d",
    "web/navi/test/layering.test.ts": "254709280423ca58",
    "web/navi/test/voice.test.ts": "24bf2376c7c2722d",
    "본문": "275b34389a6e391a"
   },
-  "sha": "dd6fc270c0e5fb7b"
+  "sha": "11cf58a35b2030f7"
  },
  "DECISIONS/33": {
   "doc": "docs/DECISIONS.md",
@@ -6409,24 +6409,24 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "061dea14a20f0f2f",
-   "0b183ec5615ea158",
+   "0a905425279007e6",
    "0ca13c96b0aed1f9",
-   "378d57d282651ce7",
-   "39d21eb10b636163",
-   "7050486e5b2409c5",
-   "ce177fb64d148199",
-   "dfb4924305c69586"
+   "4113888f87b51925",
+   "46e106cc9a5b09e0",
+   "6d1c3a434de1e590",
+   "dfb4924305c69586",
+   "e1302fbbf7aefd90",
+   "f058cd07e11bbfc4"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "sources.yaml": "998cac5b549d33e2",
    "tests/test_k2.py": "9074a7c4f00e80ef",
    "tools/ledger_cross.py": "0d90b6e1fb735238",
    "tools/verify.sh": "ca979386917b7247",
    "본문": "ee73103dbc3b4baf"
   },
-  "sha": "061dea14a20f0f2f"
+  "sha": "46e106cc9a5b09e0"
  },
  "DECISIONS/35": {
   "doc": "docs/DECISIONS.md",
@@ -6457,17 +6457,17 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0449ae517dea1c0e",
+   "144cf6d14a8c8563",
    "294291c02f0fe908",
-   "531422897b4352c1",
+   "42827a5edbb20981",
+   "49b73bf86d309b74",
    "6199d9f793c6095a",
-   "c2378a642b1f2c57",
+   "7607d36db2d115bc",
    "c3d3a7c66aa5a3d4",
-   "d97ebf15983f9642",
-   "f0006b4b8d6256ac"
+   "d97ebf15983f9642"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_reproducibility.py": "8eaef25093e09109",
    "tests/test_tools_are_wired.py": "02e622a05b6a3440",
    "tools/render_workflow.py": "2093c77d9d3c7a2a",
@@ -6475,7 +6475,7 @@
    "tools/verify.sh": "7abf1f029f004818",
    "본문": "0cab26b5ba4bac93"
   },
-  "sha": "f0006b4b8d6256ac"
+  "sha": "144cf6d14a8c8563"
  },
  "DECISIONS/353": {
   "doc": "docs/DECISIONS.md",
@@ -6635,28 +6635,28 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0b29d8d4da85f512",
-   "1d49511399d8d323",
-   "31f618efb51e06a4",
-   "34fc7676b74669a4",
-   "37751abb9738964b",
-   "734439de8dd93946",
-   "7978cb15220a8db5",
-   "a2442ea7c4c2fa09",
-   "a6206f8cedfa4a32",
-   "acc988d4c3b13316",
-   "e8521472bb5fc705",
-   "f725189af6e85a89"
+   "031e67f054a3e352",
+   "138a04ad75ad4b02",
+   "60eafa793041f2ce",
+   "7a37cd476ba4ff08",
+   "9642fc6c1a573158",
+   "9b2026649a01ad9c",
+   "9dd9f48825b24deb",
+   "9eb628154d1c7b52",
+   "ac2071d68fa277d0",
+   "c2a4a2858fefacc8",
+   "d56fbeabd79912a6",
+   "f1c25adad74c39e5"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_fix_door.py": "9d5ef4a0408b7aba",
    "tools/fix.sh": "9b226960d2a2b4ea",
-   "tools/fixable.py": "e8eb46c6a623b35a",
+   "tools/fixable.py": "91ed9d4bc430bad7",
    "tools/verify.sh": "a6926b40a8b91677",
    "본문": "e6c13faae31ae5f2"
   },
-  "sha": "acc988d4c3b13316"
+  "sha": "d56fbeabd79912a6"
  },
  "DECISIONS/364": {
   "doc": "docs/DECISIONS.md",
@@ -6727,21 +6727,21 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "2b0a0efd03e5634b",
-   "7c9e8dcbf665eb90",
-   "b5dec0efbe347580",
-   "c74e617c40dfa097"
+   "2a4eddb2b0ec5fdd",
+   "3b62179e9c9f742f",
+   "b604c0651c1aca17",
+   "bed1479e75dd7df9"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tools/countcheck.py": "8f739b6abd5d00a5",
    "tools/matchcheck.py": "d3d142a6ecd5d584",
-   "tools/naviweight.py": "4ff8d6879e6fbd7e",
+   "tools/naviweight.py": "c79ea852f43ae249",
    "web/navi/test/reroute.test.ts": "67d1cd0d4304437b",
    "web/navi/test/wiring.test.ts": "fea60abf511cef76",
    "본문": "1d9fb49f5fe6d8e7"
   },
-  "sha": "c74e617c40dfa097"
+  "sha": "3b62179e9c9f742f"
  },
  "DECISIONS/367": {
   "doc": "docs/DECISIONS.md",
@@ -6789,21 +6789,21 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "29fa14ed0bf6af94",
-   "363f21a961b3a816",
    "3c504b0a33abb6dd",
-   "480c6e9313c2b3f1",
+   "3c606a7506a26594",
    "4b7ad309a35b4f27",
-   "506f30d2c1d487a1",
-   "5fc7042321f3b5e7",
+   "6410527488206b22",
+   "67a4baa635b56ca1",
+   "6d97434b9f7ad55d",
    "70799c6feaf4a9b7",
    "80c75aa1e9d65a69",
+   "83d5505e122b5037",
    "989039f517f7769e",
-   "d4ca5c2e5cd5c3ed",
+   "d0276f51104ac8cb",
    "d92f700b9526846d"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "src/firelane/pipeline.py": "f177451c1986bf8b",
    "src/firelane/publish_web.py": "d9e8b5df0e7e1bdd",
    "tests/test_declaration_reality.py": "00ae8716fbc062b9",
@@ -6811,7 +6811,7 @@
    "tools/verify.sh": "ac17169b7af2e6ac",
    "본문": "65e854009d5665e2"
   },
-  "sha": "506f30d2c1d487a1"
+  "sha": "3c606a7506a26594"
  },
  "DECISIONS/369": {
   "doc": "docs/DECISIONS.md",
@@ -6825,24 +6825,24 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0b1853ab7adf31de",
    "131b8c3bb3dce264",
+   "19852c7636f13a0d",
    "2a829cf8df7b9085",
    "2cf1804e75bbf9d6",
    "2f62201c1e1ba7c8",
-   "405c760352d3f56c",
-   "74e7af0ba7577823",
-   "b859bf61d7165a23"
+   "cd3396fb7799f655",
+   "e131f6efecebd9d0",
+   "fabec8ba8745e5ab"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "src/firelane/seg/classify.py": "687024ef5118cfa0",
    "tools/greycheck.py": "83a607e8daa41577",
    "tools/verify.sh": "aeb085e57d155a2e",
    "tools/widthcross.py": "e3f33999f05eda24",
    "본문": "9106803bb9928fd0"
   },
-  "sha": "74e7af0ba7577823"
+  "sha": "fabec8ba8745e5ab"
  },
  "DECISIONS/37": {
   "doc": "docs/DECISIONS.md",
@@ -6920,21 +6920,21 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0dfd49c39c671016",
    "1fcdbfcbfcfbb8d8",
-   "22a19a4176f2d97b",
    "3d634f2e660f16e2",
    "52555b63db96106c",
-   "535cfbc5c4f53e2c",
    "5f49ab52695f5b67",
+   "62775a01d56e0dda",
+   "b19b473a37916273",
    "c3d140c53a232c5c",
-   "c75747aadb781138",
-   "c8e990c3e27a4e13",
-   "e37c34f1e12689ae",
-   "e391dcb2fc281873"
+   "e27ec977d4edb797",
+   "e391dcb2fc281873",
+   "e63ef89d5554a220",
+   "ed144813c3794fa0",
+   "f2f4c76aad39e155"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "src/firelane/jsonkeys.py": "2fddd96a3ead64f6",
    "src/firelane/normalize_raw.py": "0213f8b52a3cc6e4",
    "src/firelane/pipeline.py": "f177451c1986bf8b",
@@ -6950,7 +6950,7 @@
    "tools/vintage_check.py": "36902c3495dce314",
    "본문": "c467bcdfad9b7a66"
   },
-  "sha": "0dfd49c39c671016"
+  "sha": "62775a01d56e0dda"
  },
  "DECISIONS/372": {
   "doc": "docs/DECISIONS.md",
@@ -6966,13 +6966,13 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0c4653eb516dd107",
+   "10501d769a8a62aa",
    "24d4bac807295684",
    "518daa9dd236297f",
-   "d7c403c20323a65b"
+   "ec8f22d362eb8aaf"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "src/firelane/gitq.py": "a7738c6058f2a511",
    "tools/deadcheck.py": "1308250833bf1779",
    "tools/deadprobes/empty_const.py": "826b3daaf8b26607",
@@ -6981,7 +6981,7 @@
    "tools/verify.sh": "cf7556a555e3d1d3",
    "본문": "c6ff30796bbf309a"
   },
-  "sha": "0c4653eb516dd107"
+  "sha": "ec8f22d362eb8aaf"
  },
  "DECISIONS/373": {
   "doc": "docs/DECISIONS.md",
@@ -7362,15 +7362,15 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
+   "029621360e0c3fbe",
    "07713fe5209d5936",
-   "08b50f43ccc472ee",
-   "72d2e5be6a3ff070",
-   "b57bfcf4df8e16f5",
-   "b6f9c765e693a155",
-   "daed32d25d44f07a"
+   "99be598a74a58a6c",
+   "c795947f5decd133",
+   "ca3fbac6cd837372",
+   "ce4a6aeef689633e"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_guards.py": "ba05da80fe2d6b11",
    "tools/mutate.py": "fc9f4bb1f180095e",
    "tools/planwork.py": "43efc9653c637d52",
@@ -7379,7 +7379,7 @@
    "tools/verify.sh": "20cc825f05019758",
    "본문": "f54f4002f034f510"
   },
-  "sha": "72d2e5be6a3ff070"
+  "sha": "029621360e0c3fbe"
  },
  "DECISIONS/392": {
   "doc": "docs/DECISIONS.md",
@@ -7545,24 +7545,24 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0b51c55a7dc55fa7",
-   "25206ab1798fb4a5",
-   "37673746789e0440",
-   "50fe2fab3ecce4d7",
-   "753814f209d2d402",
-   "994619adc0002f50"
+   "054d07bc65c96b30",
+   "1396d2d81d109ae0",
+   "85d34a77305bdf69",
+   "89dd75472a37790a",
+   "94b88b510a04a864",
+   "dcaa83e5c389bc75"
   ],
   "parts": {
    "tests/test_nfa_table.py": "02b9a34f998cdf40",
    "tools/argcheck.py": "e56be4364d2cb2f2",
    "tools/gate_parity.py": "0a3642fb11bf42e1",
-   "tools/mutate.py": "468fe5cf70f33af8",
+   "tools/mutate.py": "b236fb00a2508cbb",
    "tools/proposal_source.py": "ee3caf44b36d3cb2",
    "tools/toolclass.py": "251f0a9210cdd5ff",
    "tools/verify.sh": "e28a1e5087ece7ed",
    "본문": "f8f2ef3a4935389b"
   },
-  "sha": "50fe2fab3ecce4d7"
+  "sha": "1396d2d81d109ae0"
  },
  "DECISIONS/399": {
   "doc": "docs/DECISIONS.md",
@@ -7766,17 +7766,17 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "1f422fe13cf2d35f",
-   "81d9bd92aab75f18",
-   "a622366881ffaefd",
-   "feae198dc0cd5734"
+   "15f4bfc248391dcc",
+   "54478db16e46fc46",
+   "625d890aa17baac9",
+   "9e4af299c7a76477"
   ],
   "parts": {
-   "tools/mutate.py": "fd04cba37d4b2c12",
+   "tools/mutate.py": "26f0202c52e83714",
    "tools/ratchet.py": "252862118d003ccb",
    "본문": "f32414b97c52571d"
   },
-  "sha": "feae198dc0cd5734"
+  "sha": "625d890aa17baac9"
  },
  "DECISIONS/411": {
   "doc": "docs/DECISIONS.md",
@@ -8120,12 +8120,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0c618ee55e429ca3",
-   "6f4cc3a720cb8fd6",
-   "90848c05da62cb98",
-   "9c3bd6373b6d2473",
-   "bc613f2a299830d3",
-   "ef54f988b45e0e58"
+   "1968ef918216b2a3",
+   "3198327a62027c66",
+   "78a5985011bdad2f",
+   "7c4f631d0841be22",
+   "ca8fac3ddbf3dadb",
+   "f7c5003fff47bf41"
   ],
   "parts": {
    "data/_acquire.json": "bc197592ee6a0221",
@@ -8138,10 +8138,10 @@
    "tools/lakecheck.py": "c2e187619e597a54",
    "tools/sweep.py": "c89c7656f1c9ef36",
    "tools/triage.py": "528d93f94feae4cb",
-   "web/navi/package-lock.json": "e509de3d41f5fc4c",
+   "web/navi/package-lock.json": "9c4c15963abcea17",
    "본문": "c6a8f84b6ace877b"
   },
-  "sha": "6f4cc3a720cb8fd6"
+  "sha": "1968ef918216b2a3"
  },
  "DECISIONS/431": {
   "doc": "docs/DECISIONS.md",
@@ -8414,12 +8414,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0a032a230048f8bd",
-   "24e6306176c3f946",
-   "8eeabfe52a5dca69",
-   "ae992d721c7989c4",
-   "c36d0b25d2c2b4f7",
-   "ca62189430431958"
+   "6e5e50c2069ffb11",
+   "893160e6702fa16a",
+   "984ba9fd23cabc60",
+   "bf900a39ffeb10e2",
+   "bfbd51f3af0093b4",
+   "f3f16422302460e5"
   ],
   "parts": {
    "data/_prep.json": "e65bb37334757a67",
@@ -8471,7 +8471,7 @@
    "tools/constbasis.py": "4d29975367485260",
    "tools/dms.py": "455a2aa8e8f94801",
    "tools/docnum_check.py": "c95bb146d38e429e",
-   "tools/mutate.py": "5416e9885d0f5a51",
+   "tools/mutate.py": "0d5e7cb9b1abe50b",
    "tools/mutate_guard.py": "3200600c5183244c",
    "tools/scopedecl.py": "c0e5e86dfa3352be",
    "tools/sealcov.py": "016d2a52a04d843d",
@@ -8480,7 +8480,7 @@
    "tools/verify.sh": "e996a21d743a66b5",
    "본문": "3f91a6b2b2ab498f"
   },
-  "sha": "ca62189430431958"
+  "sha": "6e5e50c2069ffb11"
  },
  "DECISIONS/436": {
   "doc": "docs/DECISIONS.md",
@@ -8641,21 +8641,21 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0bcef1c47058e434",
-   "384d5e2d8f63ee97",
+   "309218f07098a2d4",
+   "3214585638c05363",
+   "382db3041def5ee4",
+   "43553eccf89d6b19",
    "46154839b23bacea",
-   "5de7321254e3fb71",
-   "5f2386aff71e9744",
-   "71c846ee39d71bb7",
-   "a1465cee835da42c",
-   "b7e3fa487360d809",
-   "c093d5d6a9eff0e5",
-   "c9207d11e7d8d4fc",
-   "f4e812cc5c3ce702",
-   "fdbc2026f3fe64dc"
+   "8bdf8df6ed894091",
+   "8eeee70dece89f8b",
+   "a8c88cb7de16588f",
+   "c640b52fdbf38ad4",
+   "cea8f58bd50e9b8c",
+   "dddac26c571ec4eb",
+   "f4e812cc5c3ce702"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "docs/figures/.lock.json": "0a50e2dd9786d52d",
    "tests/test_delivercheck.py": "8eace21a684fec41",
    "tests/test_figure_ink.py": "52818d0976169bfc",
@@ -8676,7 +8676,7 @@
    "web/proposal/fig/.lock.json": "8a584759581167aa",
    "본문": "442fa4ed2877c0a5"
   },
-  "sha": "b7e3fa487360d809"
+  "sha": "3214585638c05363"
  },
  "DECISIONS/441": {
   "doc": "docs/DECISIONS.md",
@@ -8692,24 +8692,24 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "2d2c9ee469b0b0f7",
-   "3632f89b2d3e708d",
-   "365bd3b10727b71f",
-   "8c77ccf630b990f8",
-   "dba88e8787913d7c",
-   "f939fc2b1577c0ae"
+   "172ef658c2cd58e3",
+   "4d68b5243a3aee7b",
+   "7b44a0496e56da70",
+   "9a1ad5cfc345474d",
+   "d11175a92c425a3f",
+   "e28ad52bcb9b4e95"
   ],
   "parts": {
    "tests/test_fleet_turn_radius.py": "1d7017490fa0869b",
    "tests/test_navi_wireframe.py": "addfebb6cdb47a00",
-   "tools/mutate.py": "3806e3e467c13c08",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/mutate.py": "c11c26e2ffd87e7e",
+   "tools/naviweight.py": "379c58c9705ab029",
    "tools/sealcov.py": "e3cef685f982d1e7",
    "tools/uicheck.py": "f403bd6143f249c0",
    "web/navi/src/ui/motion.ts": "c255a146f282b512",
    "본문": "3e7d9c99214a80f7"
   },
-  "sha": "dba88e8787913d7c"
+  "sha": "4d68b5243a3aee7b"
  },
  "DECISIONS/442": {
   "doc": "docs/DECISIONS.md",
@@ -9264,19 +9264,19 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "2bd5b1e8d1bd6d68",
-   "5c6469d18bb2f9e1",
-   "7430f4f20a6ffe7d",
-   "94720c49476ff579"
+   "16e6d9c26e28129b",
+   "cebb1968431a2c60",
+   "d64b4a6b441baeaf",
+   "f056d027fc182c95"
   ],
   "parts": {
    "tools/delivercheck.py": "08a193a8891b55c5",
    "tools/dms.py": "a7e5da9786ea12b2",
    "tools/fix.sh": "9b226960d2a2b4ea",
-   "tools/fixable.py": "e852d02724a50e9f",
+   "tools/fixable.py": "763ce6146a0e2598",
    "본문": "372f6640a63e980d"
   },
-  "sha": "5c6469d18bb2f9e1"
+  "sha": "cebb1968431a2c60"
  },
  "DECISIONS/459": {
   "doc": "docs/DECISIONS.md",
@@ -9556,20 +9556,22 @@
    "tools/fixable.py",
    "tools/render_figures.py"
   ],
-  "fp": "view-v2",
+  "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "47a57a6278d3d54e",
-   "bacb14db3ebbf44b"
+   "51f40a22ce3eb4fc",
+   "ad7c12db15d3a936",
+   "f12b5eae9ea46ff8",
+   "f26f37dcdca4dc22"
   ],
   "parts": {
    "tools/docfsck/revised.py": "5fa83c20313e0d8f",
    "tools/fix.sh": "9b226960d2a2b4ea",
-   "tools/fixable.py": "6c21cff869a93ded",
+   "tools/fixable.py": "91ed9d4bc430bad7",
    "tools/render_figures.py": "96936925fc17c640",
    "본문": "45e1263df68870e7"
   },
-  "sha": "47a57a6278d3d54e"
+  "sha": "f26f37dcdca4dc22"
  },
  "DECISIONS/469": {
   "doc": "docs/DECISIONS.md",
@@ -10630,21 +10632,21 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "058ab77daab0a646",
-   "250276812fa87afb",
-   "3ee67601d88a9bd0",
-   "5d3e5e3fe78aa72a",
+   "126b43256657e6d4",
+   "26afe6a8b53d0a7a",
+   "3ffd19ed0eb0ab6a",
+   "431c1a5eb69fef34",
+   "55687e08efee8f2c",
+   "814fc9ef7f2defed",
    "870ab58b1fb31be8",
-   "8c17d1e0c935064d",
    "930e2645579de12e",
-   "ac38f292d4a29ccf",
-   "c6dd217150820adf",
-   "ce13286ffa2f09a5",
-   "ed89cba145d4be0a",
-   "f57163590950c1ce"
+   "a9b944ac892d428f",
+   "b0599662cdcae89d",
+   "bbcfe6e267615043",
+   "e53779e13ec8c012"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_tools_are_wired.py": "2d86ed14dd1ccc55",
    "tools/fl.sh": "f83ede79df1bfda8",
    "tools/mutate.py": "fc9f4bb1f180095e",
@@ -10653,7 +10655,7 @@
    "tools/widthcross.py": "cceb6c5086cac41b",
    "본문": "f2c4f7ca6944eb72"
   },
-  "sha": "ed89cba145d4be0a"
+  "sha": "e53779e13ec8c012"
  },
  "DECISIONS/527": {
   "doc": "docs/DECISIONS.md",
@@ -11146,16 +11148,16 @@
   "kind": "read",
   "legacy": [
    "857928638eddfc4a",
+   "9cbc62a2e07e5a66",
    "9cdb2eb39d5db4f5",
-   "be494c709252b6ab",
-   "c0a0c7c43843b018",
-   "d55c4746cbe6e959",
+   "a2d0183dfd4d9ab1",
+   "b1cc35670a8db2aa",
+   "c4ab902d8ddc612e",
    "f2b4ce7f88aa2b05",
-   "f4388efd784a5b85",
    "f549af72d4d1142f"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "sources.yaml": "1f51dbbff5df08eb",
    "src/firelane/ortho.py": "b765fff24e7466a1",
    "src/firelane/regime.py": "c8a640b90278b7c7",
@@ -11174,7 +11176,7 @@
    "tools/tonecheck.py": "1b5b5434fce7a3ad",
    "본문": "89db19bf08687f8a"
   },
-  "sha": "d55c4746cbe6e959"
+  "sha": "9cbc62a2e07e5a66"
  },
  "DECISIONS/57": {
   "doc": "docs/DECISIONS.md",
@@ -12250,16 +12252,16 @@
   "kind": "read",
   "legacy": [
    "174d4b7fb3e4f8c4",
+   "3677de89dfe59a68",
+   "5dcaafc3ef978ada",
    "668c32ff132699f5",
    "6f1c3040714b9480",
+   "7cc106e51d96dfee",
    "7cf890838c7b722f",
-   "7d4b8063660e74eb",
-   "8680334ba305c7a6",
-   "b4de203bd71a70dc",
-   "c7a23a9e81182fb2"
+   "d60c16b6dff13b95"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_contract_split.py": "2b549794df986408",
    "tests/test_fieldseal.py": "a9e9ac269773098b",
    "tests/test_guards.py": "cc5b7e7f467ea1c8",
@@ -12270,7 +12272,7 @@
    "tools/ruleset_check.py": "df3c41a20fd27cfb",
    "본문": "f93e0327f16e14fa"
   },
-  "sha": "c7a23a9e81182fb2"
+  "sha": "5dcaafc3ef978ada"
  },
  "DECISIONS/634": {
   "doc": "docs/DECISIONS.md",
@@ -12733,12 +12735,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "7020243f2af17846",
-   "8be90f7ad7924c48",
-   "90963e965ac6f01d",
-   "946ebced31ad8daa",
-   "d8eb96d6fac029c9",
-   "e9402311b579a360"
+   "096fe921e4720247",
+   "1423a6e3ee726ef5",
+   "51e37130ff365d2a",
+   "a017bd2649b26551",
+   "b03870759f7940f6",
+   "d1dae8480fb6dea1"
   ],
   "parts": {
    "data/_intake.json": "31d1814f4bea4db4",
@@ -12748,11 +12750,11 @@
    "tests/test_lake_hold.py": "774a30228fc0bbcd",
    "tests/test_sealcov.py": "c876b68d0a28601e",
    "tools/migrate_names.py": "ee884ecb342ca88a",
-   "tools/mutate.py": "fd04cba37d4b2c12",
+   "tools/mutate.py": "26f0202c52e83714",
    "tools/sealcov.py": "e3cef685f982d1e7",
    "본문": "5556c7f2f5498785"
   },
-  "sha": "e9402311b579a360"
+  "sha": "d1dae8480fb6dea1"
  },
  "DECISIONS/659": {
   "doc": "docs/DECISIONS.md",
@@ -13258,19 +13260,19 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "5d6efed383443c95",
-   "6206d73661202140",
-   "854154cdfad4a8e4",
-   "b0d9cadec0ad18a3",
-   "d570a7195e1f4c2a",
-   "e6c9f5f82f49ca89"
+   "27ad1a312b69c5f0",
+   "47c1f89f4675fe55",
+   "53da1c00eee03de6",
+   "91c485864768fbf8",
+   "e14e965616fc5a13",
+   "f358ad9abf156b69"
   ],
   "parts": {
-   "tests/test_naviweight.py": "1cc42664b8ca6f69",
+   "tests/test_naviweight.py": "46fe18e404927a38",
    "tools/uicheck.py": "f403bd6143f249c0",
    "본문": "ec3418575387a80a"
   },
-  "sha": "d570a7195e1f4c2a"
+  "sha": "f358ad9abf156b69"
  },
  "DECISIONS/7": {
   "doc": "docs/DECISIONS.md",
@@ -13319,13 +13321,13 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
+   "094c2dbda4c3a32f",
    "0f22803ca23079e6",
    "5971dfb7ad44482d",
-   "d4994ac092b589b5",
-   "e85caad158983e34"
+   "5dfd930a4226a141"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tools/gate_parity.py": "0a3642fb11bf42e1",
    "tools/gatefast.py": "4835ce5a8535d60f",
    "tools/serve.py": "704693153e2a2f72",
@@ -13333,7 +13335,7 @@
    "web/navi/playwright.config.ts": "d777380c6c0b2c3e",
    "본문": "6e7ffba42f8f62a0"
   },
-  "sha": "d4994ac092b589b5"
+  "sha": "5dfd930a4226a141"
  },
  "DECISIONS/702": {
   "doc": "docs/DECISIONS.md",
@@ -13509,22 +13511,22 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0f03c6d9dcaf7b4a",
-   "353a7e90b8fc20be",
-   "5b5eec38b9a7780b",
-   "6f14e87ac62dcc7a",
-   "7c110fac57fbf5cf",
-   "835849e96d48e872"
+   "0c56065d28ce5ee4",
+   "3dd679641f6e8281",
+   "5517f525ce9281cc",
+   "6ec08ff4973f2dd1",
+   "8b79d39dcf5002aa",
+   "9c229da4d0478b79"
   ],
   "parts": {
    "tests/test_wallab.py": "01578990d9115303",
    "tools/canary.py": "ce8ea2e0941c38eb",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/naviweight.py": "379c58c9705ab029",
    "tools/suppress.py": "d5007e49d6fb4c61",
    "tools/wallab.py": "5fe6a1a3e106d827",
    "본문": "7ffdc1e44fbcfdfc"
   },
-  "sha": "6f14e87ac62dcc7a"
+  "sha": "6ec08ff4973f2dd1"
  },
  "DECISIONS/711": {
   "doc": "docs/DECISIONS.md",
@@ -13907,23 +13909,23 @@
   "kind": "read",
   "legacy": [
    "05a619e512be1ed1",
-   "7c1c8de08cbb3cdb",
+   "2086f0fd47fb94fa",
+   "3002ba266d1b1f0f",
+   "77528859e4cea9f9",
    "87f14d6e09aa8ed6",
-   "951d1201bd9159a8",
    "a749fe5b9dce6b69",
-   "b0d6496dc8fde1f8",
    "c0938f39d8cf10ba",
-   "c2befa83218cd5eb"
+   "d16f54fcdcd92747"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_contract_split.py": "6c2d055c906202f5",
    "tests/test_testsplit.py": "ba14771ab7cdf6b0",
    "tools/testpick.py": "7fa6474e6a9c08ff",
    "tools/testsplit.py": "f991d32f22c963ae",
    "본문": "d7783244145ee755"
   },
-  "sha": "c2befa83218cd5eb"
+  "sha": "3002ba266d1b1f0f"
  },
  "DECISIONS/769": {
   "doc": "docs/DECISIONS.md",
@@ -14019,18 +14021,18 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "1eae753bc9911605",
-   "2b1ddf55ff60f180",
-   "3b8c40b62785fcbc",
-   "5524146c2b82f143",
-   "769eb66a6735b17b",
-   "7c39b21461cb439f",
-   "998c7ff3a5de8c31",
-   "a2cae190c69a6a32",
-   "bc4a3e09f9f2fca4",
-   "be9276035103b443",
-   "dfea8c9c89208e63",
-   "f0b6ab01c6f4b5a0"
+   "5dffbe5be33e8a77",
+   "7a115c88f1a62167",
+   "9c79f75d472c6dba",
+   "b5847af2b4da4ebb",
+   "bbf8f8b0ae1ce8b2",
+   "c65a41143cb6abd5",
+   "ccf6ed8d315f0f70",
+   "d1a4997a628a2ff5",
+   "d224198b1252e42b",
+   "d4ecb389d775c011",
+   "d8f544283a4e819c",
+   "dc9300aa4dc72864"
   ],
   "parts": {
    ".github/dependabot.yml": "c94e52fb81f72a40",
@@ -14038,12 +14040,12 @@
    "ops-worker/package-lock.json": "6076dcf1abf0e249",
    "sources.yaml": "1f51dbbff5df08eb",
    "tests/test_chain_is_alive.py": "b674b4cad63acdd8",
-   "tests/test_naviweight.py": "1cc42664b8ca6f69",
+   "tests/test_naviweight.py": "46fe18e404927a38",
    "tools/gate_parity.py": "0a3642fb11bf42e1",
    "tools/gatefast.py": "4835ce5a8535d60f",
    "본문": "a1f864ca666be3cc"
   },
-  "sha": "be9276035103b443"
+  "sha": "b5847af2b4da4ebb"
  },
  "DECISIONS/773": {
   "doc": "docs/DECISIONS.md",
@@ -14063,16 +14065,16 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "042a9c2d298b966c",
-   "53ec711c83e17d6c",
-   "860e2721f29b7a22",
-   "aeb93915be3cd7dc",
-   "b4e9f9e2dc9966a2",
-   "d352be734838952f"
+   "01eb4052347bde51",
+   "059afb6de4686121",
+   "3e8916d8a3d48860",
+   "875541c4b1da5f63",
+   "d94304f7d402092e",
+   "fde5a293efa0fd52"
   ],
   "parts": {
    "data/_acquire.json": "bc197592ee6a0221",
-   "ops-worker/package-lock.json": "057dd917113a9dcc",
+   "ops-worker/package-lock.json": "378797a4cdf45cb9",
    "ops-worker/scripts/deploy.sh": "40a8eff1e77dd89d",
    "ops-worker/src/index.ts": "7788ceb3b4883684",
    "ops-worker/src/relay.ts": "8b5c2d336b134a47",
@@ -14084,7 +14086,7 @@
    "tools/verify.sh": "9864a122bd60ce7e",
    "본문": "84d23a05effcb2d2"
   },
-  "sha": "53ec711c83e17d6c"
+  "sha": "059afb6de4686121"
  },
  "DECISIONS/774": {
   "doc": "docs/DECISIONS.md",
@@ -14097,21 +14099,21 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "1e135ad1bfec5d6f",
-   "283ce9b7e49295bd",
-   "5c6241b182c565aa",
-   "630636c84f369e87",
-   "9bd9d96ebe958fcd",
-   "bd706426bc9512bc"
+   "48de1bf56c21e3fe",
+   "9cd62177f72a8dff",
+   "a93f61397ae4ed0f",
+   "a9d94b63d4780788",
+   "f2aab7b9633828fe",
+   "f2eb9df6eeffbf71"
   ],
   "parts": {
-   "tests/test_naviweight.py": "1cc42664b8ca6f69",
+   "tests/test_naviweight.py": "46fe18e404927a38",
    "tools/docsealfp.py": "21f943a4123f8397",
    "tools/golden.py": "665187dddf4fda78",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/naviweight.py": "379c58c9705ab029",
    "본문": "7e96e739fdc77c12"
   },
-  "sha": "283ce9b7e49295bd"
+  "sha": "9cd62177f72a8dff"
  },
  "DECISIONS/775": {
   "doc": "docs/DECISIONS.md",
@@ -14152,12 +14154,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "11884490fd08e760",
-   "37d3a4ca6b179166",
-   "398eaeec317b0c95",
-   "bf98bd26245bf189",
-   "d298fa3f14026e34",
-   "f5ced0e43da1245e"
+   "276ce3485dd77919",
+   "4267be8b715a267f",
+   "7a9624285ac5f8bd",
+   "800224bab1ab5b20",
+   "a62222aedce43194",
+   "c82d144a31c33dbd"
   ],
   "parts": {
    "sources.yaml": "998cac5b549d33e2",
@@ -14165,11 +14167,11 @@
    "tests/test_docseal_view.py": "bb28d83c83746f8a",
    "tests/test_uicheck.py": "5ba70096053d82dc",
    "tools/docsealfp.py": "21f943a4123f8397",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/naviweight.py": "379c58c9705ab029",
    "tools/uichecktest.py": "62a4de5182f778c9",
    "본문": "a4b27b138e2fb3e1"
   },
-  "sha": "37d3a4ca6b179166"
+  "sha": "7a9624285ac5f8bd"
  },
  "DECISIONS/778": {
   "doc": "docs/DECISIONS.md",
@@ -14213,12 +14215,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "118c254c35db73f6",
-   "15665c83a9e2a258",
-   "9c38f7f051f2f0db",
-   "cf8d7dcaaaf6bdea",
-   "dfa35a743a901c43",
-   "e5868a14cc6f8316"
+   "159f6b4e92206fc6",
+   "30ba6179bd7c1b7e",
+   "394f642b12ae9f7e",
+   "8b1251c797e19e85",
+   "b99ed96b1f4aca80",
+   "bc61054750a800b0"
   ],
   "parts": {
    "sources.yaml": "998cac5b549d33e2",
@@ -14234,10 +14236,10 @@
    "tools/pushready.py": "39877e76efdd5f37",
    "tools/verify.sh": "b7fc512ff4490823",
    "web/config.js": "25b0469e1fffe1f6",
-   "web/navi/package-lock.json": "39a71fc0a84b648a",
+   "web/navi/package-lock.json": "9fcd7f9f942dd1c1",
    "본문": "ad590e05396b48f5"
   },
-  "sha": "dfa35a743a901c43"
+  "sha": "bc61054750a800b0"
  },
  "DECISIONS/78": {
   "doc": "docs/DECISIONS.md",
@@ -14421,14 +14423,14 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0fecf35829c76f9c",
-   "159ee5020c43bee8",
-   "80ba8e666c3f3348",
-   "815ac206057bc0fc",
-   "a4b0028d59936733",
-   "b3b2f8621a1e3f12",
-   "bc72c7a63aff00af",
-   "bd3273560acc89c3"
+   "185c316b962c819c",
+   "1d469099cce56fdf",
+   "1e3c6f17274b1bde",
+   "31438e039244a9d8",
+   "4134bd1a205ffc6f",
+   "6796e78866159a7d",
+   "b14cb8d91a60f872",
+   "bb91b9f77ed05037"
   ],
   "parts": {
    ".pre-commit-config.yaml": "2a9d722b6ec7193e",
@@ -14437,10 +14439,10 @@
    "tests/test_firstscreen.py": "57e3565d2e9da097",
    "tests/test_guards.py": "98d3f7bf8dee6405",
    "tools/commit_policy.py": "8f4cee3c33a241bc",
-   "tools/firstscreen.py": "85393d9a38b776ae",
-   "본문": "d0740d4b3495f87e"
+   "tools/firstscreen.py": "5a3d8b680e4b157b",
+   "본문": "f678acc7207c9093"
   },
-  "sha": "0fecf35829c76f9c"
+  "sha": "31438e039244a9d8"
  },
  "DECISIONS/788": {
   "doc": "docs/DECISIONS.md",
@@ -14685,10 +14687,10 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "00ec890374314bf1",
-   "e01c1930dfd4cd92",
-   "f3e6cd719f544d0e",
-   "f448bda1fca8bafa"
+   "20b9d4380c50b255",
+   "6bdf5566f5cc9836",
+   "c9bafd723191532b",
+   "e8b649ae4abc9579"
   ],
   "parts": {
    "data/_acquire.json": "bc197592ee6a0221",
@@ -14697,11 +14699,11 @@
    "tests/test_declaration_sync.py": "600ece1e5a10305d",
    "tests/test_normalize_rules.py": "d439ba95d8879ded",
    "tools/bldg_buried.py": "b1f948dd0b76e139",
-   "tools/firstscreen.py": "85393d9a38b776ae",
+   "tools/firstscreen.py": "5a3d8b680e4b157b",
    "web/config.js": "25b0469e1fffe1f6",
    "본문": "b2f8465a4ce4f2eb"
   },
-  "sha": "f448bda1fca8bafa"
+  "sha": "e8b649ae4abc9579"
  },
  "DECISIONS/797": {
   "doc": "docs/DECISIONS.md",
@@ -14721,12 +14723,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0dfe1619e6c14b8e",
-   "161d93dcd085ed1d",
-   "34f2450eca597234",
-   "3dd8c1400461db7f",
-   "99abd395a97a5f6c",
-   "c4df19e45da46f21"
+   "066682bfb0ff81ba",
+   "2231cdb09df35b3e",
+   "43b4e0be45b5496f",
+   "520cba5e143b7e70",
+   "5eb3415af5bd41f9",
+   "99c8262a8aefd85e"
   ],
   "parts": {
    "sources.yaml": "973ee3318c5254d0",
@@ -14736,13 +14738,13 @@
    "tests/test_ledger_outputs.py": "52ea9797963dedc1",
    "tests/test_shardseal.py": "176bbbbabc825d3c",
    "tools/bldg_buried.py": "b1f948dd0b76e139",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/naviweight.py": "379c58c9705ab029",
    "tools/uicheck.py": "987fcd9358f2d34f",
    "web/config.js": "25b0469e1fffe1f6",
    "web/navi/test/opsPinPanel.test.ts": "983ee5cb2be2bc92",
    "본문": "8a3b936322e5b886"
   },
-  "sha": "c4df19e45da46f21"
+  "sha": "99c8262a8aefd85e"
  },
  "DECISIONS/799": {
   "doc": "docs/DECISIONS.md",
@@ -14848,12 +14850,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0ffc6a189c8edd85",
-   "4e5a24727569435a",
-   "6a7bfaddfac02c56",
-   "d0e88551584ba1b8",
-   "e10577e12955fe3c",
-   "f5301acb289b80fe"
+   "303b6796a647d154",
+   "37017299a3514c6a",
+   "7dff545ae223d06d",
+   "9a9a51fd9586e1fa",
+   "e792c0cbf37608bc",
+   "eae884d774ce0885"
   ],
   "parts": {
    "sources.yaml": "8b584b9687bfb79c",
@@ -14866,11 +14868,11 @@
    "tools/pushready.py": "39877e76efdd5f37",
    "tools/testpick.py": "7fa6474e6a9c08ff",
    "tools/uicheck.py": "c0d60af22f33d0c2",
-   "web/navi/package-lock.json": "52c2d7fcb4aa4c8c",
-   "web/navi/package.json": "d44116c14d7ece6c",
+   "web/navi/package-lock.json": "4c90c3a9aee653e6",
+   "web/navi/package.json": "c8323b3eabac2c1d",
    "본문": "c0d44f2faf7904e8"
   },
-  "sha": "e10577e12955fe3c"
+  "sha": "e792c0cbf37608bc"
  },
  "DECISIONS/803": {
   "doc": "docs/DECISIONS.md",
@@ -15070,19 +15072,19 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "00ce39f940ef740a",
-   "02ad075bf05cae36",
-   "a9bb437e84edc66e",
-   "cd8b3db5c26727c7"
+   "643c8aed5e5a745a",
+   "bf8802c1c15fea96",
+   "de4c2c4428f14731",
+   "f4b730e3f6f00a2b"
   ],
   "parts": {
    "tests/test_guards.py": "ba05da80fe2d6b11",
    "tests/test_tracked_guard.py": "4c78167a17dbd7ec",
-   "tools/firstscreen.py": "85393d9a38b776ae",
+   "tools/firstscreen.py": "5a3d8b680e4b157b",
    "tools/pushready.py": "39877e76efdd5f37",
    "본문": "2b8d93a195c217e2"
   },
-  "sha": "a9bb437e84edc66e"
+  "sha": "bf8802c1c15fea96"
  },
  "DECISIONS/814": {
   "doc": "docs/DECISIONS.md",
@@ -15161,28 +15163,28 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "175cb7a22cfa0c7b",
-   "2788cc03404e5800",
-   "278998b8664567b2",
-   "5fabdd5fc1c95447",
-   "693d9ec4dea72195",
-   "7cbed60210e15a54",
-   "844e5cb7ea352186",
-   "88120c6e73dd9a5b",
-   "9e5bb5acc871236b",
-   "a9852629cc1b3231",
-   "e88358d5fdf1b99a",
-   "e9e3e911ca5a8672"
+   "0955560cd5c1b288",
+   "0efb193684acf1fc",
+   "2ab875eb20ab11d5",
+   "44b463c6c25c9517",
+   "4b092d1e10ab24bc",
+   "6d4f3b20f16399cc",
+   "74711f4e01af468b",
+   "aaa42fba1fac0c79",
+   "c45fd830cadf37cc",
+   "c5b14caf099add07",
+   "e5e5ed92dca40e4a",
+   "f82143a630bc2bd0"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_pushready_ratchet.py": "b2f9815e65f599ea",
-   "tools/mutate.py": "fd04cba37d4b2c12",
+   "tools/mutate.py": "26f0202c52e83714",
    "tools/pushready.py": "39877e76efdd5f37",
    "tools/ratchet.py": "252862118d003ccb",
    "본문": "4c8e7e029fa32673"
   },
-  "sha": "278998b8664567b2"
+  "sha": "e5e5ed92dca40e4a"
  },
  "DECISIONS/819": {
   "doc": "docs/DECISIONS.md",
@@ -15196,22 +15198,22 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0f3ea362142caef1",
-   "3a021d1f351f10bf",
-   "5a7645651d9282ea",
-   "692576053f924142",
-   "69b203c9d13f2287",
-   "9c801b714ac60dd7"
+   "206ca9af1e09954d",
+   "3e10f5b6d5e18a4b",
+   "6a55aaa9261bb4ba",
+   "c8d851d889409f0f",
+   "cb0410d85b7a74f5",
+   "e8a32c200d656d5d"
   ],
   "parts": {
    "tests/test_mutate.py": "f5f480e85cca7863",
-   "tools/mutate.py": "fd04cba37d4b2c12",
+   "tools/mutate.py": "26f0202c52e83714",
    "tools/mutatescope.py": "1a2cba22222e9c98",
    "tools/mutatetest.py": "626634b7bb1b7828",
    "tools/sizetable.py": "7d67ad6835d85fce",
    "본문": "87f9bd272d857406"
   },
-  "sha": "0f3ea362142caef1"
+  "sha": "3e10f5b6d5e18a4b"
  },
  "DECISIONS/82": {
   "doc": "docs/DECISIONS.md",
@@ -15241,20 +15243,20 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "75995396ffb350ec",
-   "77b5472d13f7b420",
-   "7cac690fdea2a9aa",
-   "c32948d41827fcb4"
+   "1e43c461bfefa757",
+   "25b44f68c1d0b655",
+   "a7d6fc53be06b1ce",
+   "daeedc5566acad99"
   ],
   "parts": {
    "tests/test_mutate.py": "d22cb3d130275266",
-   "tools/mutate.py": "fdc08dd2c68fb42b",
+   "tools/mutate.py": "eafef038686d27c6",
    "tools/mutatescope.py": "1a2cba22222e9c98",
    "tools/mutatetest.py": "626634b7bb1b7828",
    "tools/ratchet.py": "252862118d003ccb",
    "본문": "27f1336f99b0f15e"
   },
-  "sha": "75995396ffb350ec"
+  "sha": "a7d6fc53be06b1ce"
  },
  "DECISIONS/821": {
   "doc": "docs/DECISIONS.md",
@@ -15270,22 +15272,22 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "1a6ed93e549fcf82",
-   "31caf28b7faae3dc",
-   "749d92e49fac90e7",
-   "7d634b489e580706"
+   "062bf0fb374861ec",
+   "127a06fde6e76238",
+   "373f7982a209f907",
+   "acdf2f2441c75047"
   ],
   "parts": {
    "tests/ratchet_names.py": "613a6d546aa8b755",
    "tests/test_mutate.py": "f5f480e85cca7863",
    "tests/test_pushready.py": "d9870c39cecff0cc",
    "tests/test_ratchet_names_0.py": "f409b23003cabf82",
-   "tools/mutate.py": "fdc08dd2c68fb42b",
+   "tools/mutate.py": "eafef038686d27c6",
    "tools/pushready.py": "39877e76efdd5f37",
    "tools/testpick.py": "7fa6474e6a9c08ff",
    "본문": "415394ced33dd5e0"
   },
-  "sha": "31caf28b7faae3dc"
+  "sha": "062bf0fb374861ec"
  },
  "DECISIONS/822": {
   "doc": "docs/DECISIONS.md",
@@ -15321,19 +15323,19 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0b1c7c788db48ade",
-   "4b728446b699d54b",
-   "52783db07c128a9c",
-   "e0cb2970f7225799"
+   "59b781de036606ce",
+   "a2519e51b13e9595",
+   "b740b4cf7cef904a",
+   "bb5cc12cf97e3e54"
   ],
   "parts": {
    "src/firelane/bldg_fill.py": "a8425b67910bb0fc",
    "tests/test_bldg_fill.py": "21fd9cbd3705529c",
    "tools/bldg_overlap.py": "8b87b2b875ad4651",
-   "tools/firstscreen.py": "85393d9a38b776ae",
+   "tools/firstscreen.py": "5a3d8b680e4b157b",
    "본문": "fa07becec969a864"
   },
-  "sha": "4b728446b699d54b"
+  "sha": "59b781de036606ce"
  },
  "DECISIONS/824": {
   "doc": "docs/DECISIONS.md",
@@ -15346,19 +15348,19 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "328532acd7c37c74",
-   "47330f1eb40e4045",
-   "990d9119ddcfbbd7",
-   "b7a263fe18392758"
+   "5babe5720d11140d",
+   "7546cc4022fd267f",
+   "9bf9001752b4af36",
+   "c8078f2b5071c950"
   ],
   "parts": {
-   "tools/firstscreen.py": "85393d9a38b776ae",
-   "tools/naviweight.py": "80dd786679350e64",
+   "tools/firstscreen.py": "5a3d8b680e4b157b",
+   "tools/naviweight.py": "379c58c9705ab029",
    "tools/uicheck.py": "c0d60af22f33d0c2",
    "web/navi/scripts/glance.mjs": "a53d258cc899b796",
    "본문": "407ccbcea6ebbc6e"
   },
-  "sha": "47330f1eb40e4045"
+  "sha": "c8078f2b5071c950"
  },
  "DECISIONS/825": {
   "doc": "docs/DECISIONS.md",
@@ -15525,6 +15527,37 @@
    "본문": "1d2913feb3ba6b10"
   },
   "sha": "1115d983755d96df"
+ },
+ "DECISIONS/852": {
+  "doc": "docs/DECISIONS.md",
+  "files": [
+   "tests/test_naviweight.py",
+   "tests/test_relock_bot_pr.py",
+   "tools/golden.py",
+   "tools/relock_bot_pr.sh",
+   "web/navi/package-lock.json",
+   "web/navi/package.json"
+  ],
+  "fp": "view-v3",
+  "kind": "read",
+  "legacy": [
+   "194cb313c3978727",
+   "37b505be3e480219",
+   "4e89c249b7570a0d",
+   "7f4456698012c44f",
+   "8a6a278739504cfd",
+   "bdbd35e79266e4db"
+  ],
+  "parts": {
+   "tests/test_naviweight.py": "46fe18e404927a38",
+   "tests/test_relock_bot_pr.py": "66c5f97a17ee70da",
+   "tools/golden.py": "665187dddf4fda78",
+   "tools/relock_bot_pr.sh": "0ae978ada68d0c9c",
+   "web/navi/package-lock.json": "6076dcf1abf0e249",
+   "web/navi/package.json": "c8323b3eabac2c1d",
+   "본문": "e7da16c0694b2d85"
+  },
+  "sha": "37b505be3e480219"
  },
  "DECISIONS/86": {
   "doc": "docs/DECISIONS.md",
@@ -16208,23 +16241,23 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "14d285163f79ac6c",
-   "240d12855ed692d8",
-   "24a4521fd97e4276",
-   "30961223a9229f93",
-   "3d59df3840cd5e6d",
-   "4e8049963378dd17",
-   "5054eafd13c6f25b",
-   "95ab3824bfbe4041",
-   "b61267498c8a5a20",
-   "b94b86ea3364e9f5",
-   "ef8a081fcb4f0d0a",
-   "f1abbed8d19ec022"
+   "38f9330c913181bb",
+   "3fa531d6cda755ae",
+   "570ee8a6fd4aae94",
+   "5e4628edba7ecfde",
+   "68f526ffed5d093b",
+   "939af86a9f75a90a",
+   "9841781e18d15fb8",
+   "ae37fbf092d63779",
+   "ae96a9e2fc4e7d90",
+   "b85299bf7fd07ad7",
+   "c991bc24cf0ef847",
+   "de141aec4e25035f"
   ],
   "parts": {
    ".github/actions/stage-site/action.yml": "a8dd2a68cb88fa32",
    ".github/dependabot.yml": "c94e52fb81f72a40",
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "docker-compose.yml": "8b48a87d305e97ab",
    "src/contracts/vision.py": "d16004113ef6e158",
    "tests/test_commit_policy.py": "54a6882d24efb637",
@@ -16244,7 +16277,7 @@
    "tools/depgroups_check.py": "f00accbe1172cfb6",
    "tools/doc_fsck.py": "e41aa4a935e713ce",
    "tools/encoding_check.py": "c95775e8ba0838f7",
-   "tools/firstscreen.py": "85393d9a38b776ae",
+   "tools/firstscreen.py": "5a3d8b680e4b157b",
    "tools/matchcheck.py": "d3d142a6ecd5d584",
    "tools/merge_batch.sh": "a2c71a9979023da6",
    "tools/owned_paths.py": "151b666e7829822b",
@@ -16255,7 +16288,7 @@
    "tools/web_manifest.py": "0286fb5e3d48b396",
    "본문": "9b88a43d31e16d8b"
   },
-  "sha": "4e8049963378dd17"
+  "sha": "3fa531d6cda755ae"
  },
  "MASTER/12-1": {
   "doc": "docs/MASTER.md",
@@ -16296,24 +16329,24 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "01a0e033844369db",
-   "10c74d6291b0773a",
-   "355c7390c94ee899",
-   "3b3a39fe8abbead2",
-   "537adc1c7e79814b",
-   "564bbc29ccc4f33c",
-   "a3853ea84281ca63",
-   "d8259411ec087ae3"
+   "48aa2898559cd0cc",
+   "578d8d38886945b2",
+   "60dbfc963ddaa3bb",
+   "75fbcd8f75c6b772",
+   "89d26b8e6d3de6d5",
+   "8cdce94fabf7868c",
+   "d19b34a0ce6ee1ff",
+   "eb342d25f910020e"
   ],
   "parts": {
-   ".github/workflows/contract.yml": "9e3109dcff621f2e",
+   ".github/workflows/contract.yml": "fcf5eb6acbd502fe",
    "tests/test_guards.py": "389a7dc763d381a1",
    "tools/commit_policy.py": "8f4cee3c33a241bc",
-   "tools/firstscreen.py": "85393d9a38b776ae",
+   "tools/firstscreen.py": "5a3d8b680e4b157b",
    "tools/web_manifest.py": "0286fb5e3d48b396",
    "본문": "143706736c7d4b20"
   },
-  "sha": "d8259411ec087ae3"
+  "sha": "48aa2898559cd0cc"
  },
  "MASTER/12-11": {
   "doc": "docs/MASTER.md",
@@ -16893,18 +16926,18 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "01e67907448fd5a5",
-   "1cc1fb8ac14803cb",
-   "3e1a885cc24477cc",
-   "4970e09ef1049659",
-   "4c3eb936f77599bc",
-   "6b47205916043c05",
-   "76b5c4b54882f412",
-   "77c51898bb4730cd",
-   "78a559b671bf56ee",
-   "a5842928f4cd387d",
-   "b4ab9eeb711c63be",
-   "caad606658afa374"
+   "0245e3da21dc78b0",
+   "1b55eb0b35ac8481",
+   "1f8a996f5d8408d4",
+   "2bf544117292d48f",
+   "77a7c520045bcf9d",
+   "b24f4c205afaabed",
+   "d9ed306a7df637d7",
+   "db71fb4a86eeb6b0",
+   "df3f52637f4512ec",
+   "efd05fdf21bd3c1c",
+   "f106207c9bfa902b",
+   "f939c431c2d2f834"
   ],
   "parts": {
    ".devcontainer/devcontainer.json": "b7e90d1b7282ad4e",
@@ -16944,9 +16977,9 @@
    "web/navi/src/domain/geo.ts": "83c9ea1316faa851",
    "web/navi/src/domain/vehicle.ts": "416f5631b2fa2139",
    "web/navi/src/ui/tokens.ts": "771c1573e8b768ca",
-   "본문": "c1fce408b8c02ded"
+   "본문": "5c279cd49dc124aa"
   },
-  "sha": "4c3eb936f77599bc"
+  "sha": "df3f52637f4512ec"
  },
  "MASTER/17-0": {
   "doc": "docs/MASTER.md",
@@ -18014,6 +18047,7 @@
    "tests/test_ratchetstore.py",
    "tests/test_read_dispatch.py",
    "tests/test_refcheck_paths.py",
+   "tests/test_relock_bot_pr.py",
    "tests/test_relock_decision.py",
    "tests/test_rvpower.py",
    "tests/test_scopedecl.py",
@@ -18056,6 +18090,7 @@
    "tools/pushready.py",
    "tools/ratchet.py",
    "tools/ratchetstore.py",
+   "tools/relock_bot_pr.sh",
    "tools/rvpower.py",
    "tools/rvsheet.py",
    "tools/sealcov.py",
@@ -18070,12 +18105,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "2a1469a39aa124b8",
-   "54beff4242692c21",
-   "8010985585173bbb",
-   "c4020a5d597a647a",
-   "ca14598c114397fa",
-   "d431c6063b367ef3"
+   "21687235edf074a0",
+   "259ad0071a84fbb5",
+   "2e179749bfce62bb",
+   "50de91571e7cc96a",
+   "97b6790f70992fc3",
+   "b9f35129fd1a756c"
   ],
   "parts": {
    "ops-worker/scripts/deploy.sh": "65cc7cd4211fdcca",
@@ -18162,6 +18197,7 @@
    "tests/test_ratchetstore.py": "b5f1cafff40050c7",
    "tests/test_read_dispatch.py": "966a5a42dd335888",
    "tests/test_refcheck_paths.py": "c5aa1e7928a6c7c8",
+   "tests/test_relock_bot_pr.py": "a815ed4e663f5cb3",
    "tests/test_relock_decision.py": "df819fa9ec3b4407",
    "tests/test_rvpower.py": "d4df4d8cb032f725",
    "tests/test_scopedecl.py": "ef3f8692cc800988",
@@ -18204,6 +18240,7 @@
    "tools/pushready.py": "0c125dc26bd8c7da",
    "tools/ratchet.py": "cbc7688aafb782c4",
    "tools/ratchetstore.py": "008512b99bba5ccd",
+   "tools/relock_bot_pr.sh": "c85258ace4d60aea",
    "tools/rvpower.py": "bbafbae9e53f1c59",
    "tools/rvsheet.py": "546f1dfc652b20fa",
    "tools/sealcov.py": "e3cef685f982d1e7",
@@ -18214,9 +18251,9 @@
    "tools/testsplit.py": "01e918c69a6496f0",
    "tools/xsec_leak.py": "dbe5bc2b5b11429a",
    "web/navi/package.json": "a1e30a72f5affcec",
-   "본문": "c58be3917be23ee4"
+   "본문": "f055ccb81d59d3e4"
   },
-  "sha": "c4020a5d597a647a"
+  "sha": "2e179749bfce62bb"
  },
  "MASTER/24": {
   "doc": "docs/MASTER.md",
@@ -18965,12 +19002,12 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "15904bcadee2f878",
-   "43b4b8bc7162a88c",
-   "4aaec2e0b3a4b916",
-   "53a0ce3dfe5d5e31",
-   "9e5c9436229c48e8",
-   "c71f36b389ae8a55"
+   "20b14e8bf01eec34",
+   "4cc43eb3e1d5bf12",
+   "99f22ee9ec4197b6",
+   "a97dfb2367888302",
+   "f504e50e40e176c3",
+   "fb0745aaeda16fe6"
   ],
   "parts": {
    "sources.yaml": "ab86dfc479f380ed",
@@ -18988,10 +19025,10 @@
    "tools/tidy.py": "b8da409849cdd807",
    "tools/whoknows.py": "69c643537039c2f4",
    "tools/widthcross.py": "e3f33999f05eda24",
-   "web/navi/package-lock.json": "6712ef24a64dde60",
+   "web/navi/package-lock.json": "f01c2734dc8085fa",
    "본문": "9973c70925482467"
   },
-  "sha": "4aaec2e0b3a4b916"
+  "sha": "20b14e8bf01eec34"
  },
  "PLAN/10-1": {
   "doc": "docs/PLAN.md",
@@ -19466,23 +19503,23 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "117a55ea6c78a0b0",
-   "2448fcc8bc16e639",
+   "24177594c3492bb7",
    "2ac4553d34f8ea03",
    "3304bf1f92f3b3b1",
-   "696177d201a7f8da",
+   "4ad9f053a9c8cf02",
+   "58c447712cac3fab",
+   "5c7884b88cf3c7ac",
    "8450b681e1136263",
-   "da3e7ac591ac3573",
-   "e85f80b25b96cf10"
+   "da3e7ac591ac3573"
   ],
   "parts": {
-   ".github/workflows/deploy.yml": "4c7e8953e4ccf2fb",
+   ".github/workflows/deploy.yml": "b33e16cf22af911c",
    "tests/test_n1.py": "5f0550f291bbd6f9",
    "tools/fl.sh": "f83ede79df1bfda8",
    "web/config.js": "25b0469e1fffe1f6",
    "본문": "ffec76639831d6e6"
   },
-  "sha": "e85f80b25b96cf10"
+  "sha": "24177594c3492bb7"
  },
  "README/판정의_뼈대": {
   "doc": "README.md",
