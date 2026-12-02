@@ -157,7 +157,7 @@
 "test_navi_graph_fresh.py": "19684a82ac9984e2",
 "test_navi_wireframe.py": "f1537f82be57b587",
 "test_navi_worker.py": "b95a25d3562ababe",
-"test_naviweight.py": "f34a72dc98d39ce4",
+"test_naviweight.py": "c804e4243a9fec44",
 "test_nfa_compare.py": "71521e805a000a64",
 "test_nfa_table.py": "ac8f7c1845865d36",
 "test_ngi_pairing.py": "1f4f8281537b82d3",
@@ -216,6 +216,7 @@
 "test_refcheck_paths.py": "88db89f72854a896",
 "test_regime.py": "6bd71bf446a8e2f6",
 "test_release_procedure.py": "317b5db56fc77203",
+"test_relock_bot_pr.py": "23be11ee3998fe10",
 "test_relock_decision.py": "70b4444102920001",
 "test_remeasure.py": "224083f2ab0e1d5a",
 "test_repo_numbers.py": "a124a65f18840368",
@@ -269,7 +270,7 @@
 "test_toolchain_declarations.py": "319225b4bb67d12b",
 "test_toolclass.py": "f5a37e4aadcf6745",
 "test_tools_are_wired.py": "b71b8974bfbf0913",
-"test_tracked_guard.py": "9877c35d1d72a2c5",
+"test_tracked_guard.py": "7889b0017390245c",
 "test_train_order.py": "5596770c5c279db3",
 "test_turn_restriction_filter.py": "b66b33b46b48ca09",
 "test_uicheck.py": "f2e75288a7459547",
@@ -1186,6 +1187,9 @@
 ".env"
 ],
 "test_release_procedure.py": [
+".env"
+],
+"test_relock_bot_pr.py": [
 ".env"
 ],
 "test_relock_decision.py": [
@@ -32126,6 +32130,19 @@
 "src/firelane/seg/vehicle.py",
 "tools/env_check.py"
 ],
+"test_relock_bot_pr.py": [
+"sources.yaml",
+"src/firelane/__init__.py",
+"src/firelane/ledger.py",
+"src/firelane/naming.py",
+"src/firelane/paths.py",
+"src/firelane/scope.py",
+"src/firelane/seg/__init__.py",
+"src/firelane/seg/params.py",
+"src/firelane/seg/vehicle.py",
+"tools/env_check.py",
+"tools/relock_bot_pr.sh"
+],
 "test_relock_decision.py": [
 "sources.yaml",
 "src/firelane/__init__.py",
@@ -40989,6 +41006,7 @@
 "tests/test_refcheck_paths.py",
 "tests/test_regime.py",
 "tests/test_release_procedure.py",
+"tests/test_relock_bot_pr.py",
 "tests/test_relock_decision.py",
 "tests/test_remeasure.py",
 "tests/test_repo_numbers.py",

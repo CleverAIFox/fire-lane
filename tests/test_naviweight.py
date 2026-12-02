@@ -217,3 +217,121 @@ def test_dev_unregisters_the_service_worker_instead_of_registering_it():
     assert "import.meta.env.DEV" in tail and "unregister" in tail and "caches.delete" in tail, (
         "개발에서 옛 워커를 떼고 캐시를 비우지 않는다 — 옛 세션이 남긴 워커가 개발 모듈을 계속 내준다")
     assert tail.index("import.meta.env.DEV") < tail.index(".register("), "등록이 개발 분기보다 앞에 있다"
+
+
+# ── ⑥ 의존성만 바뀐 변경의 허용폭 (DECISIONS §852) ─────────────────
+# ★ 무는 것은 「#415 가 초록인가」가 아니라 **허용폭이 정확히 그 경우에만 열리는가**다 —
+#   경계 양쪽 · 앱 코드 섞임 · base 못 구함(닫힌 쪽) · 판별이 파일 목록에서 온다는 것.
+
+DEP = sorted(NW.DEP_ONLY_FILES)
+
+
+def test_the_slack_is_measured_from_the_declared_value_and_bites_at_the_edge():
+    d = NW.ENTRY_BYTES
+    assert NW.entry_verdict(d + NW.DEP_ONLY_SLACK, d, DEP)[0], "허용폭 끝(+256B)을 막는다"
+    ok, why = NW.entry_verdict(d + NW.DEP_ONLY_SLACK + 1, d, DEP)
+    assert not ok and "허용폭" in why, "허용폭 밖(+257B)을 통과시킨다"
+    assert NW.entry_verdict(d, d, None) == (True, ""), "선언 안이면 판별을 묻지 않는다"
+
+
+def test_one_app_file_takes_the_slack_to_zero():
+    ok, why = NW.entry_verdict(NW.ENTRY_BYTES + 1, NW.ENTRY_BYTES, [*DEP, "web/navi/src/App.tsx"])
+    assert not ok and "web/navi/src/App.tsx" in why, "앱 코드가 섞였는데 허용폭을 준다"
+    ok, _ = NW.entry_verdict(NW.ENTRY_BYTES + 1, NW.ENTRY_BYTES, ["web/navi/package-lock.json", "uv.lock"])
+    assert not ok, "내비 의존성 밖의 파일이 섞였는데 허용폭을 준다"
+
+
+def test_unknown_base_fails_closed():
+    assert not NW.entry_verdict(NW.ENTRY_BYTES + 1, NW.ENTRY_BYTES, None)[0], "base 를 못 구했는데 허용폭을 준다"
+    assert not NW.entry_verdict(NW.ENTRY_BYTES + 1, NW.ENTRY_BYTES, [])[0], "바뀐 파일이 없는데 허용폭을 준다"
+
+
+def _repo(tmp_path: Path) -> Path:
+    """base 커밋 하나 · 그 위에 의존성만 바꾼 커밋 하나. (base 는 `base` 가지)"""
+    r = tmp_path / "r"
+    (r / "web" / "navi" / "src").mkdir(parents=True)
+    g = ["git", "-C", str(r), "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false"]
+    subprocess.run(["git", "init", "-q", "-b", "base", str(r)], check=True, timeout=60)
+    (r / "web/navi/package-lock.json").write_text("{}\n", encoding="utf-8")
+    (r / "web/navi/src/App.tsx").write_text("x\n", encoding="utf-8")
+    subprocess.run([*g, "add", "-A"], check=True, timeout=60)
+    subprocess.run([*g, "commit", "-qm", "base"], check=True, timeout=60)
+    subprocess.run([*g, "switch", "-qc", "bump"], check=True, timeout=60)
+    (r / "web/navi/package-lock.json").write_text('{"v": 2}\n', encoding="utf-8")
+    subprocess.run([*g, "commit", "-qam", "bump"], check=True, timeout=60)
+    return r
+
+
+def _clear_ci(monkeypatch) -> None:
+    for k in ("GITHUB_EVENT_PATH", "GITHUB_EVENT_NAME", "GITHUB_ACTIONS"):
+        monkeypatch.delenv(k, raising=False)
+
+
+def test_changed_files_reads_the_list_against_a_local_base(tmp_path: Path, monkeypatch):
+    r = _repo(tmp_path)
+    monkeypatch.setattr(NW, "ROOT", r)
+    _clear_ci(monkeypatch)
+    files, _ = NW.changed_files("base")
+    assert files == ["web/navi/package-lock.json"]
+    (r / "web/navi/src/App.tsx").write_text("y\n", encoding="utf-8")
+    subprocess.run(["git", "-C", str(r), "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false",
+                    "commit", "-qam", "app"], check=True, timeout=60)
+    files, _ = NW.changed_files("base")
+    assert files == ["web/navi/package-lock.json", "web/navi/src/App.tsx"], "섞인 커밋의 앱 파일을 못 본다"
+
+
+def test_changed_files_is_none_when_the_base_cannot_be_found(tmp_path: Path, monkeypatch):
+    r = _repo(tmp_path)
+    monkeypatch.setattr(NW, "ROOT", r)
+    _clear_ci(monkeypatch)
+    assert NW.changed_files("origin/없는가지")[0] is None, "없는 base 로 목록을 만든다"
+    assert NW.changed_files(None)[0] is None, "PR · push 밖인데 base 를 지어낸다"
+
+
+def test_changed_files_reads_the_github_event(tmp_path: Path, monkeypatch):
+    r = _repo(tmp_path)
+    monkeypatch.setattr(NW, "ROOT", r)
+    _clear_ci(monkeypatch)
+    base = subprocess.run(["git", "-C", str(r), "rev-parse", "base"], capture_output=True, text=True,
+                          check=True, timeout=60).stdout.strip()
+    ev = tmp_path / "event.json"
+    monkeypatch.setenv("GITHUB_EVENT_PATH", str(ev))
+
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "pull_request")
+    ev.write_text(json.dumps({"pull_request": {"base": {"sha": base}}}), encoding="utf-8")
+    assert NW.changed_files(None)[0] == ["web/navi/package-lock.json"], "PR 의 base.sha 를 못 읽는다"
+
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
+    ev.write_text(json.dumps({"before": base}), encoding="utf-8")
+    assert NW.changed_files(None)[0] == ["web/navi/package-lock.json"], "push 의 before 를 못 읽는다"
+
+    ev.write_text(json.dumps({"before": "0" * 40}), encoding="utf-8")
+    assert NW.changed_files(None)[0] is None, "새 가지의 첫 push(before 0)에서 base 를 지어낸다"
+
+    ev.write_text(json.dumps({"before": "f" * 40}), encoding="utf-8")
+    assert NW.changed_files(None)[0] is None, "없는 커밋을 base 로 삼아 목록을 만든다"
+
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    assert NW.changed_files(None)[0] is None, "base 가 없는 이벤트에서 목록을 만든다"
+
+
+def _wire(monkeypatch, over: int, files):
+    monkeypatch.setattr(NW, "bare_entry_bytes", lambda: (NW.ENTRY_BYTES + over, None))
+    monkeypatch.setattr(NW, "changed_files", lambda base=None: (files, "시험"))
+    monkeypatch.setattr(NW, "worker_faults", lambda assets=None: [])
+
+
+def test_check_passes_a_dependency_only_bump_and_says_why(monkeypatch, capsys):
+    _wire(monkeypatch, 64, DEP)
+    bad = NW.check(True)
+    assert not [b for b in bad if "진입 청크" in b], bad
+    assert "+64B" in capsys.readouterr().out, "허용폭으로 통과시키면서 얼마 넘었는지 안 찍는다"
+
+
+def test_check_stays_red_when_mixed_or_unknown(monkeypatch):
+    _wire(monkeypatch, 64, [*DEP, "web/navi/src/App.tsx"])
+    assert any("섞였다" in b for b in NW.check(True)), "섞였는데 빨강이 아니다"
+    _wire(monkeypatch, 64, None)
+    assert any("못 구했다" in b for b in NW.check(True)), "base 를 못 구했는데 빨강이 아니다"
+    _wire(monkeypatch, NW.DEP_ONLY_SLACK + 1, DEP)
+    assert any("허용폭" in b for b in NW.check(True)), "허용폭 밖인데 빨강이 아니다"
