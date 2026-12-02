@@ -3338,7 +3338,7 @@ DORI 식별 등급에서 유도하고 최악 화각(103.4°)을 써 **19.0m** �
 반복 사례는 `DECISIONS.md` 가 든다.
 
 <!--gen: sections inherit blank-->
-★ **강제자 칸의 분모.** 절 3,748 전수 · **분모(blank) 0절** · 물림(inherit) 2,403절.
+★ **강제자 칸의 분모.** 절 3,754 전수 · **분모(blank) 0절** · 물림(inherit) 2,407절.
 세 수는 `tools/docgen.py` 가 `dms.scan()` 에서 받아 채운다 — 종전 232 는 그 도구가
 절을 틀리게 세던 때의 수고, 그 뒤 하루에 네 번 낡았다(DECISIONS §246).
 <!--/gen-->
@@ -5059,6 +5059,7 @@ ui/       그리기         상태를 모른다. 받은 것을 그린다
 | `tests/test_dms_ancestry.py` | 조상 판정이 **네 모양을 다 가르는가** |
 | `tests/test_write_route.py` | 2차 경로가 **막힌 길을 안 쓰는가** — 소스 글자가 아니라 산출물로 본다 |
 | `tests/test_relock_decision.py` | 재잠금이 필요한가를 **지문이** 답하는가 — 사람의 산문이 아니라 |
+| `tests/test_relock_bot_pr.py` | 봇 PR 재잠금 스크립트(`tools/relock_bot_pr.sh`)가 **판정이 움직였으면 lock 을 안 치는가** — 멈춤 넷 · 초록 경로 · `--dry-run`(DECISIONS §852) |
 | `tests/test_fleet_profiles.py` | 차량 제원 배선이 **조용히 기준차로 떨어지지 않는가** |
 | `tests/test_tile_zoom_agreement.py` | **굽는 줌과 읽는 줌이 같은가** |
 | `tests/test_figure_fit.py` | 그림 라벨이 **폭까지** 화면·박스 안에 드는가 |
