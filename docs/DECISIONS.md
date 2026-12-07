@@ -52829,6 +52829,7 @@ PLAN #40 이 지도를 `@rnmapbox/maps` 로 적었다 — 그것은 Mapbox 토�
 | 항목 | 상태 | 내용 |
 |---|---|---|
 | `npm_override_typescript_estree_minimatch` | **열림**(외부 대기) | 걷는 조건: `npm view @typescript-eslint/typescript-estree dependencies.minimatch` 가 `^11` 이상을 내고 override 없이 `npm ls minimatch` 가 11 이상으로 풀린다. 지금은 8.72.2 가 `^10.2.2` 라 override 가 필요하다(GHSA-g3hv-75wg-m249 · 고친 판 11.0.1 부터). fallback: override 를 유지하되 린트가 깨지면 걷고 경고를 사유와 함께 닫는다(§203 의 길) |
+| `npm_override_fontnik_glob` | **열림**(외부 대기 · 2026-12-07 더함) | 걷는 조건: `npm view fontnik version dependencies.glob` 이 `glob` 14.0.6 이상을 허용하는 판을 내고 override 없이 `npm ls glob` 이 14.0.6 이상으로 풀린다. 지금은 최신 0.7.7 이 `^7.1.6` 이라 override 가 필요하다(Dependabot 경고 97번 · 고친 판 14.0.6 부터 · 같은 override 가 `minimatch` 를 11.0.10 으로 올려 96번도 닫는다). fallback: override 를 유지하되 `font-inspect` 가 깨지면 걷고 경고를 사유와 함께 닫는다(§203 의 길) |
 | `npm_override_source_map_js` | **해소**(2026-11-15) | override 를 걷었다 |
 
 **`source-map-js` override 를 걷을 수 있는가 — 재서 걷었다.** 저장소 밖 복사본에서 override 를 뺀 `package.json` 으로 `npm install --package-lock-only` → `lock` 이 **바이트 그대로**(`source-map-js` 1.2.2 · 부모 `^1.2.2` · 최신 1.2.2)이고 `npm ci --dry-run` 이 통과한다(`package-lock.json` 에는 `overrides` 칸이 없다). 아무 일도 안 하던 override 였다. 저장소의 `npm install` · `npm ci` 는 안 돌렸다 — **저장소 lock 은 바이트 그대로**다(`package.json` 한 줄만 바뀌었다).
