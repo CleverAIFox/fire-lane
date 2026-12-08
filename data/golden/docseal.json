@@ -16939,18 +16939,18 @@
   "fp": "view-v3",
   "kind": "read",
   "legacy": [
-   "0245e3da21dc78b0",
-   "1b55eb0b35ac8481",
-   "1f8a996f5d8408d4",
-   "2bf544117292d48f",
-   "77a7c520045bcf9d",
-   "b24f4c205afaabed",
-   "d9ed306a7df637d7",
-   "db71fb4a86eeb6b0",
-   "df3f52637f4512ec",
-   "efd05fdf21bd3c1c",
-   "f106207c9bfa902b",
-   "f939c431c2d2f834"
+   "1864ebea5b0a832b",
+   "1b7ce88b4ba8b684",
+   "308779139b60342c",
+   "33d036a8ed50b8c1",
+   "3ea8f3e3524aed8e",
+   "46a1fbb1e995dff5",
+   "57a3f55572a96d25",
+   "a7d1271ecc4f7926",
+   "ba7b442f95608357",
+   "d4a931667464fd12",
+   "f7bb5e3199cea808",
+   "f817a47320b97587"
   ],
   "parts": {
    ".devcontainer/devcontainer.json": "b7e90d1b7282ad4e",
@@ -16990,9 +16990,9 @@
    "web/navi/src/domain/geo.ts": "83c9ea1316faa851",
    "web/navi/src/domain/vehicle.ts": "416f5631b2fa2139",
    "web/navi/src/ui/tokens.ts": "771c1573e8b768ca",
-   "본문": "5c279cd49dc124aa"
+   "본문": "f7044f69065f8269"
   },
-  "sha": "df3f52637f4512ec"
+  "sha": "3ea8f3e3524aed8e"
  },
  "MASTER/17-0": {
   "doc": "docs/MASTER.md",
