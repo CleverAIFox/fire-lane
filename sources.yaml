@@ -4505,6 +4505,21 @@ pending:
   fallback: |
     ★ 걷을 날이 안 와도 앞으로 간다 — override 를 유지한다. 위험은 override 가 11 을 `typescript-estree` 의 `^10` 에 **억지로** 얹는 것이다(API 가 안 맞으면 린트가 깨진다 ·
       지금까지는 `npm run lint` 초록). 린트가 깨지면 override 를 걷고 `typescript-eslint` 를 내리지 말고 Dependabot 경고를 사유와 함께 닫는다(DECISIONS §203 의 길).
+- key: npm_override_fontnik_glob
+  desc: web/navi 의 npm `overrides` — `fontnik` 아래 `glob` 을 ^14.0.6 으로 (개발 의존 · 번들 밖)
+  source: 'fontnik 상류 릴리스 — 확인 명령 `npm view fontnik version dependencies.glob` (2026-12-07 실측 최신 0.7.7 이 `^7.1.6`)'
+  status: 외부 대기 2026-12-07 — `fontnik` 이 `glob >=14.0.6` 을 받는 판을 내는 날 이 override 를 걷는다
+  blocking: |
+    ★ 이것은 **날짜가 아니라 사건 조건**이다. 걷는 조건: 위 확인 명령이 `glob` 을 14.0.6 이상으로 허용하는 판을 내고
+      `npm ls glob` 이 override 없이 14.0.6 이상으로 풀린다. 그 날 `package.json` 의 `overrides` 에서 이 항목을 빼고 이 항목의 status 를 해소로 고친다.
+    ★ 왜 있나 — `glob` 14.0.5 이하에 절대 경로 `ignore` 패턴이 `root`/`cwd` 의 중괄호에서 우회되는 결함이 있고(Dependabot 경고 97번 · moderate) 고친 판이 14.0.6 부터다.
+      `fontnik` 0.7.7(최신)이 `^7.1.6` 을 묶어 **override 가 없으면 lock 이 7.x 를 든다** — Dependabot 보안 갱신은 fontnik 을 0.4.8 로 내리는 길밖에 못 찾아 실패했다.
+      같은 override 가 `minimatch` 를 11.0.10 으로 올려 경고 96번도 닫는다. 개발 의존이고 `web/navi/dist` 에 안 들어간다.
+    ★ 쓰는 자리는 하나다 — `fontnik/bin/font-inspect` 의 `glob.sync(pattern, { nodir, cwd, matchBase })`. glob 14 에서 같은 호출이 돈다(2026-12-07 실측 · `font-inspect --help` 초록).
+      `tests/test_npm_overrides_declared.py` 가 이 항목이 열려 있는지 문다.
+  fallback: |
+    ★ 걷을 날이 안 와도 앞으로 간다 — override 를 유지한다. 위험은 14 를 fontnik 의 `^7` 에 **억지로** 얹는 것이다(`font-inspect` 가 깨질 수 있다).
+      깨지면 override 를 걷고 fontnik 을 내리지 말고 Dependabot 경고를 사유와 함께 닫는다(DECISIONS §203 의 길).
 - key: npm_override_source_map_js
   desc: web/navi 의 npm `overrides` — `source-map-js` 를 1.2.2 로 고정했던 것 (PLAN 없음 · Dependabot PR 301번 판올림 뒤)
   source: npm — `source-map-js` 최신 1.2.2 · 부모(`postcss`)가 `^1.2.2` 를 요구한다

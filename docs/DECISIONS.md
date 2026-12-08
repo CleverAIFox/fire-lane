@@ -52829,6 +52829,7 @@ PLAN #40 이 지도를 `@rnmapbox/maps` 로 적었다 — 그것은 Mapbox 토�
 | 항목 | 상태 | 내용 |
 |---|---|---|
 | `npm_override_typescript_estree_minimatch` | **열림**(외부 대기) | 걷는 조건: `npm view @typescript-eslint/typescript-estree dependencies.minimatch` 가 `^11` 이상을 내고 override 없이 `npm ls minimatch` 가 11 이상으로 풀린다. 지금은 8.72.2 가 `^10.2.2` 라 override 가 필요하다(GHSA-g3hv-75wg-m249 · 고친 판 11.0.1 부터). fallback: override 를 유지하되 린트가 깨지면 걷고 경고를 사유와 함께 닫는다(§203 의 길) |
+| `npm_override_fontnik_glob` | **열림**(외부 대기 · 2026-12-07 더함) | 걷는 조건: `npm view fontnik version dependencies.glob` 이 `glob` 14.0.6 이상을 허용하는 판을 내고 override 없이 `npm ls glob` 이 14.0.6 이상으로 풀린다. 지금은 최신 0.7.7 이 `^7.1.6` 이라 override 가 필요하다(Dependabot 경고 97번 · 고친 판 14.0.6 부터 · 같은 override 가 `minimatch` 를 11.0.10 으로 올려 96번도 닫는다). fallback: override 를 유지하되 `font-inspect` 가 깨지면 걷고 경고를 사유와 함께 닫는다(§203 의 길) |
 | `npm_override_source_map_js` | **해소**(2026-11-15) | override 를 걷었다 |
 
 **`source-map-js` override 를 걷을 수 있는가 — 재서 걷었다.** 저장소 밖 복사본에서 override 를 뺀 `package.json` 으로 `npm install --package-lock-only` → `lock` 이 **바이트 그대로**(`source-map-js` 1.2.2 · 부모 `^1.2.2` · 최신 1.2.2)이고 `npm ci --dry-run` 이 통과한다(`package-lock.json` 에는 `overrides` 칸이 없다). 아무 일도 안 하던 override 였다. 저장소의 `npm install` · `npm ci` 는 안 돌렸다 — **저장소 lock 은 바이트 그대로**다(`package.json` 한 줄만 바뀌었다).
@@ -55477,3 +55478,21 @@ uv run python tools/pushready.py       # 마지막
 **허용폭이 0 이어도 지나가는가.** 이 커밋은 `tools/` 와 `docs/` 를 바꾸므로 #415 의 바뀐 파일이 `DEP_ONLY_FILES` 의 부분집합이 아니다 — 허용폭 0. 진입 청크 112,782B 가 새 선언 112,782B **이하**라 허용폭에 기대지 않고 통과한다(로컬 `naviweight --build` 로 확인).
 
 **재지 않은 것.** 이 커밋을 얹은 #415 의 CI 실행(푸시하지 않았다). 첫 화면의 KB 아래 자리(1,957 · 1,988 은 도구가 내는 정수 KB 이고 1,938.7 · 1,970.1 은 2026-12-01 에 잰 값이다).
+
+## 854. `FIRE_LANE_OPS_TOKEN` 한시 면제를 회수했다 — 등록됐고 도구가 「되돌릴 날이 왔다」로 울었다
+
+> 2026-12-08
+
+유병률  **0회** — 면제가 낡은 것을 도구가 스스로 잡았다(`ruleset_check` 의 「등록됐는데 선언이 남아 있다」 갈래). 사람이 놓친 자리가 아니다
+
+강제자  `tools/ruleset_check.py`(등록됐는데 면제 선언이 남으면 운다 — 이번에 그 갈래가 처음 울었다) · `tests/test_workflow_guards.py`(면제 표의 두 갈래를 가짜 표로 묻는다 — 실물을 비워도 그대로다). 하위 없음
+
+쓴 칸  없음 — 사유: 도구의 면제 표와 정본 문서 한 문단을 지웠다. 대장 · 발행물의 칸을 읽지 않았다
+
+**무엇이 울었나.** `merge_batch.sh --release` 의 B 단계 앞 룰셋 검사가 「`FIRE_LANE_OPS_TOKEN` 이 등록됐는데 면제 선언이 남아 있다 — 되돌릴 날이 왔다」로 멈췄다. §657 이 열어 둔 구멍이 닫힐 때 알리라고 만든 갈래가 설계대로 울었다.
+
+**한 것.** `ruleset_check.UNREGISTERED_OK` 를 빈 표로 두었다 — 이름은 남긴다(시험이 바꿔 끼우고 · 다음 한시 면제의 자리다). MASTER §12-1 「한시로 낮춘 것」 문단을 회수 기록 한 줄로 바꿨다. `ruleset_check` rc=0(bypass 0) · `tests/test_workflow_guards.py` · `tests/test_workflow_html_sync.py` 31 통과.
+
+**같은 날 되돌린 저장소 설정 하나.** `delete_branch_on_merge` 가 True 라 같은 검사가 울었다 — 다른 저장소에 권한 설정이 여기에도 켜진 것이다. 켜 두면 `part/infra → dev` 머지가 `part/infra` 를 지운다. `gh api -X PATCH repos/CleverAIFox/fire-lane -f delete_branch_on_merge=false` 로 §12-1 방침에 맞췄다(코드 변경 없음).
+
+**안 본 것.** 중개자가 실제로 서서 `vars.FIRE_LANE_OPS_URL` 이 채워졌는지 · 토큰 값이 맞는지 — 도구는 이름만 본다(§12-1).
