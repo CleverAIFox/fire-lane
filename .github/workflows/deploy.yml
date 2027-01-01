@@ -123,7 +123,7 @@ jobs:
           # ★ 정본은 `.python-version` 하나다 (W3-17). 배포가 게이트와 다른
           #   런타임에서 돌면 초록불이 배포를 보증하지 않는다.
           python-version-file: .python-version
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: "0.12.13"          # ★ 핀. 종전에는 셋 다 "그날의 최신" 이었다
           enable-cache: true
@@ -139,7 +139,7 @@ jobs:
           ops-token: ${{ secrets.FIRE_LANE_OPS_TOKEN }}   # ★ 2026-11-06 (DECISIONS §655) — 주소는 vars · 토큰은 secrets
 
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d  # v6
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9  # v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5
         with:
           path: web
       - id: deployment
@@ -158,7 +158,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7
         with:
           python-version-file: .python-version
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: "0.12.13"
           enable-cache: true

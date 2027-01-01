@@ -133,10 +133,10 @@ jobs:
           #   내비 노드 22 vs 20 과 같은 형태의 파이썬 판이다(§186-2).
           #   `tests/test_ci_env.py` 가 판이 한 곳에서 오는지 강제한다.
           python-version-file: .python-version
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7
         with:
           node-version: "22"
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: "0.12.13"
           enable-cache: true
@@ -594,7 +594,7 @@ jobs:
       #   라고 적고 있었다. 선언된 중복도 중복이다.
 
       - name: 내비 노드 — 배포 액션과 같은 판으로
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7
         with:
           node-version-file: web/navi/.nvmrc
           cache: npm
@@ -714,10 +714,10 @@ jobs:
           #   내비 노드 22 vs 20 과 같은 형태의 파이썬 판이다(§186-2).
           #   `tests/test_ci_env.py` 가 판이 한 곳에서 오는지 강제한다.
           python-version-file: .python-version
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7
         with:
           node-version: "22"
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: "0.12.13"
           enable-cache: true
@@ -784,10 +784,10 @@ jobs:
           #   내비 노드 22 vs 20 과 같은 형태의 파이썬 판이다(§186-2).
           #   `tests/test_ci_env.py` 가 판이 한 곳에서 오는지 강제한다.
           python-version-file: .python-version
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7
         with:
           node-version: "22"
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: "0.12.13"
           enable-cache: true
@@ -875,12 +875,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
       - name: 내비 노드 — 배포 액션과 같은 판으로
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7
         with:
           node-version-file: web/navi/.nvmrc
           cache: npm
           cache-dependency-path: web/navi/package-lock.json
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: "0.12.13"
       - name: 내비 설치 · 빌드 (빌드본 스모크가 읽는다)
@@ -957,7 +957,7 @@ jobs:
         with:
           # ★ 정본은 `.python-version` 하나다 (W3-17).
           python-version-file: .python-version
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: "0.12.13"
           enable-cache: true
